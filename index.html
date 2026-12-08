@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة الزكاة | المال والذهب والزروع والمواشي والعقارات والفطر والأسهم والتجارة</title><meta name="description" content="احسب زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة مجاناً بالعربي."><meta name="robots" content="index,follow">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><meta name="theme-color" content="#065f46">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#f6f7f4;color:#1f2937;line-height:1.9}
+a{color:#065f46} .top{background:#065f46;color:#fff;padding:16px;text-align:center} .top h1{margin:0;font-size:23px} .top p{margin:6px 0 0;opacity:.92;font-size:14px}
+nav{background:#fff;border-bottom:1px solid #e5e7eb;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;position:sticky;top:0;z-index:10} nav a{text-decoration:none;background:#ecfdf5;padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px} nav a:hover,nav a.active{background:#065f46;color:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:16px 12px 60px} .card{background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 4px 18px rgba(0,0,0,.04)} h2{color:#065f46;margin:6px 0 12px} h3{color:#0f766e} table{width:100%;border-collapse:collapse;margin:10px 0} th,td{border:1px solid #e5e7eb;padding:9px;text-align:right;font-size:14px} th{background:#ecfdf5}
+.note{background:#fffbeb;border:1px solid #fde68a;padding:12px;border-radius:12px} .note2{background:#ecfdf5;border:1px solid #a7f3d0;padding:12px;border-radius:12px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-radius:10px;margin:6px 0;font-size:16px;font-family:inherit} label{font-weight:700;font-size:14px} .btn{width:100%;background:#065f46;color:#fff;border:0;padding:14px;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer} .btn2{background:#b45309} .btn3{background:#7c3aed} .btn4{background:#0e7490} .btn5{background:#be123c} .btn6{background:#1d4ed8} .btn7{background:#047857}
+.tabbtn{border:0;padding:11px 16px;border-radius:999px;font-weight:800;cursor:pointer;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08)} .tabbtn.active{background:#facc15}
+.result{margin-top:14px;padding:14px;border-radius:12px;background:#ecfdf5} footer{text-align:center;color:#6b7280;font-size:13px;padding:24px;line-height:1.8}
+.hero{background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;text-align:center} .hero h2{color:#fff}
+</style></head><body>
+<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي وبالجنيه</p></div>
+<nav><a href="index.html" class="active">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav><div class="wrap">
+<div class="card hero"><h2>احسب زكاتك في دقيقة - بدون تسجيل وبدون دومين</h2><p>اختر نوع الزكاة، اكتب الأرقام، وسيظهر لك هل بلغت النصاب؟ وكم تخرج؟ ولماذا؟</p>
+<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px">
+<button class="tabbtn active" id="btn-mal" onclick="showTab('mal')">💰 المال والذهب</button>
+<button class="tabbtn" id="btn-zuroo" onclick="showTab('zuroo')">🌾 الزروع</button>
+<button class="tabbtn" id="btn-anam" onclick="showTab('anam')">🐪 المواشي</button>
+<button class="tabbtn" id="btn-aqar" onclick="showTab('aqar')">🏠 العقارات</button>
+<button class="tabbtn" id="btn-fitr" onclick="showTab('fitr')">🌙 الفطر</button>
+<button class="tabbtn" id="btn-ashum" onclick="showTab('ashum')">📈 الأسهم</button>
+<button class="tabbtn" id="btn-tijara" onclick="showTab('tijara')">🛒 التجارة</button>
+</div></div>
+<div id="tab-mal" class="card"><h2>زكاة المال والذهب والفضة - 2.5%</h2><div class="note">اجمع كل ما تملك واطرح الديون. لو بلغ النصاب ومر حول هجري، الزكاة = الصافي ÷ 40. النصاب 85 جرام ذهب عيار 21 أو 595 جرام فضة.</div>
+<label>💵 كاش في البيت + البنك + المحفظة (بالجنيه)</label><input id="cash" type="number" placeholder="مثال: 150000">
+<label>🟡 ذهب عيار 24 (بالجرام) - تحويل: جرام 21 = جرام 24 × 0.875 ، جرام 18 = جرام 24 × 0.75</label><input id="gold24" type="number" placeholder="مثال: 50">
+<label>سعر جرام الذهب عيار 24 اليوم</label><input id="goldPrice" type="number" placeholder="مثال: 6500">
+<label>⚪ فضة (بالجرام)</label><input id="silverG" type="number" placeholder="مثال: 0">
+<label>سعر جرام الفضة</label><input id="silverPrice" type="number" placeholder="مثال: 85">
+<label>🧾 ديون عليك مستحقة قريباً</label><input id="debts" type="number" placeholder="مثال: 10000">
+<label>اختر النصاب</label><select id="nisabType"><option value="gold21">85 جرام ذهب عيار 21 (دار الإفتاء المصرية)</option><option value="gold24">85 جرام ذهب عيار 24</option><option value="silver">595 جرام فضة (أنفع للفقير)</option></select>
+<label><input type="checkbox" id="haul" checked style="width:auto"> مرّ عليه حول هجري كامل؟</label><br><br><button class="btn" onclick="calcMal()">احسب زكاة المال</button><div id="resMal"></div></div>
+<div id="tab-zuroo" class="card" style="display:none"><h2>زكاة الزروع والثمار - العشر أو نصف العشر</h2><div class="note">لا يشترط الحول، الزكاة يوم الحصاد. النصاب 5 أوسق. سقي بمطر = 10%، بآلة وتكلفة = 5%، مختلط = 7.5%.</div>
+<label>نوع المحصول</label><select id="cropType"><option>قمح</option><option>أرز</option><option>ذرة</option><option>فول</option><option>عدس</option><option>تمر / بلح</option><option>زبيب</option><option>أخرى - حبوب تُدخر وتُكال</option></select>
+<label>إجمالي المحصول بعد التصفية (بالكيلو)</label><input id="cropKg" type="number" placeholder="مثال: 2000">
+<label>طريقة الري</label><select id="irrig"><option value="10">مطر / بدون تكلفة - 10%</option><option value="5">بآلة وتكلفة - 5%</option><option value="7.5">مختلط - 7.5%</option></select>
+<label>النصاب المعتمد (بالكيلو)</label><select id="cropNisab"><option value="653">653 كجم - الوسط المشهور</option><option value="612">612 كجم</option><option value="900">900 كجم - اللجنة الدائمة</option></select>
+<button class="btn btn2" onclick="calcZuroo()">احسب زكاة الزروع</button><div id="resZuroo"></div></div>
+<div id="tab-anam" class="card" style="display:none"><h2>زكاة الأنعام - الإبل والبقر والغنم</h2><div class="note">3 شروط: تبلغ النصاب، يمر عليها حول، تكون سائمة ترعى أغلب السنة.</div>
+<label>النوع</label><select id="animalType"><option value="camel">إبل - جمال</option><option value="cow">بقر وجاموس</option><option value="sheep">غنم - ضأن وماعز</option></select>
+<label>العدد الكلي (بما فيها الصغار)</label><input id="animalCount" type="number" placeholder="مثال: 45">
+<label><input type="checkbox" id="saima" checked style="width:auto"> سائمة؟</label><br><label><input type="checkbox" id="haul2" checked style="width:auto"> مر عليها حول؟</label><br><br><button class="btn btn3" onclick="calcAnam()">احسب زكاة المواشي</button><div id="resAnam"></div></div>
+<div id="tab-aqar" class="card" style="display:none"><h2>زكاة العقارات - حسب النية</h2><div class="note">سكن = لا زكاة في قيمته. تجارة = 2.5% من القيمة السوقية. إيجار = الزكاة في الإيجار المدخر فقط.</div>
+<label>نوع العقار / نيتك</label><select id="aqarType"><option value="sakan">سكن شخصي</option><option value="tijara">للتجارة - للبيع والربح</option><option value="ijar">للإيجار</option><option value="ard_tijara">أرض للتجارة</option><option value="ard_sakan">أرض للسكن أو الزراعة</option><option value="taht_inshaa">عقار تحت الإنشاء للبيع</option></select>
+<label>القيمة السوقية الحالية (بالجنيه) - لو للتجارة</label><input id="aqarValue" type="number" placeholder="مثال: 2000000">
+<label>الإيجار المدخر بعد المصاريف (بالجنيه) - لو للإيجار</label><input id="aqarRentSaved" type="number" placeholder="مثال: 120000">
+<label>سعر جرام الذهب عيار 21 اليوم</label><input id="aqarGold21" type="number" placeholder="مثال: 5600">
+<label>ديون مرتبطة بالعقار</label><input id="aqarDebts" type="number" placeholder="مثال: 50000">
+<label><input type="checkbox" id="aqarHaul" checked style="width:auto"> مر عليه حول هجري؟</label><br><br><button class="btn btn4" onclick="calcAqar()">احسب زكاة العقار</button><div id="resAqar"></div></div>
+<div id="tab-fitr" class="card" style="display:none"><h2>زكاة الفطر - عن كل فرد</h2><div class="note">تجب على كل مسلم، صاع عن كل فرد (حوالي 3 كيلو رز أو قمح). تخرج قبل صلاة العيد، ويجوز قبلها بيوم أو يومين.</div>
+<label>عدد أفراد الأسرة (بما فيهم الأطفال والمولود قبل غروب آخر يوم رمضان)</label><input id="fitrPersons" type="number" placeholder="مثال: 5">
+<label>نوع الحبوب</label><select id="fitrKind"><option>أرز</option><option>قمح</option><option>تمر</option><option>عدس / فول</option></select>
+<label>مقدار الصاع للفرد (بالكيلو) - الافتراضي 3 كيلو</label><input id="fitrKgPer" type="number" value="3">
+<label>سعر الكيلو اليوم (بالجنيه) - لو هتخرجها فلوس</label><input id="fitrPrice" type="number" placeholder="مثال: 35">
+<button class="btn btn5" onclick="calcFitr()">احسب زكاة الفطر</button><div id="resFitr"></div></div>
+<div id="tab-ashum" class="card" style="display:none"><h2>زكاة الأسهم - تجارة أو استثمار؟</h2><div class="note">لو شاري السهم عشان تبيعه وتكسب = تحسب على القيمة السوقية. لو شاريه عشان تفضل معك وتاخد أرباح = تحسب على الأرباح المدخرة.</div>
+<label>نيتك من الأسهم</label><select id="ashumType"><option value="tijara">للتجارة والمضاربة - للبيع والربح</option><option value="istithmar">للاستثمار - للأرباح السنوية</option></select>
+<label>القيمة السوقية للأسهم اليوم (بالجنيه)</label><input id="ashumValue" type="number" placeholder="مثال: 500000">
+<label>أرباح مدخرة من الأسهم (بالجنيه)</label><input id="ashumDiv" type="number" placeholder="مثال: 30000">
+<label>كاش معك من الأسهم (بالجنيه)</label><input id="ashumCash" type="number" placeholder="مثال: 10000">
+<label>ديون عليك مرتبطة بالأسهم</label><input id="ashumDebts" type="number" placeholder="مثال: 0">
+<label>سعر جرام الذهب عيار 21 اليوم</label><input id="ashumGold21" type="number" placeholder="مثال: 5600">
+<label><input type="checkbox" id="ashumHaul" checked style="width:auto"> مر عليه حول هجري؟</label><br><br><button class="btn btn6" onclick="calcAshum()">احسب زكاة الأسهم</button><div id="resAshum"></div></div>
+<div id="tab-tijara" class="card" style="display:none"><h2>زكاة عروض التجارة - بضاعة المحل والمخزون</h2><div class="note">تاجر؟ اجمع بضاعتك بسعر البيع اليوم + الكاش + الديون لك، واطرح الديون عليك. الصافي لو بلغ النصاب، الزكاة 2.5%.</div>
+<label>قيمة البضاعة بسعر البيع اليوم (بالجنيه)</label><input id="tijaraGoods" type="number" placeholder="مثال: 300000">
+<label>نقدية في الخزنة والبنك (بالجنيه)</label><input id="tijaraCash" type="number" placeholder="مثال: 50000">
+<label>ديون لك عند الزباين مضمونة (بالجنيه)</label><input id="tijaraRecv" type="number" placeholder="مثال: 30000">
+<label>ديون عليك للموردين والأقساط (بالجنيه)</label><input id="tijaraDebts" type="number" placeholder="مثال: 80000">
+<label>سعر جرام الذهب عيار 21 اليوم</label><input id="tijaraGold21" type="number" placeholder="مثال: 5600">
+<label><input type="checkbox" id="tijaraHaul" checked style="width:auto"> مر عليه حول هجري؟</label><br><br><button class="btn btn7" onclick="calcTijara()">احسب زكاة التجارة</button><div id="resTijara"></div></div>
+<div class="card"><h2>كيف تحسب الزكاة؟ شرح سريع لكل الأنواع</h2>
+<p><b>المال والذهب:</b> الصافي ÷ 40 = الزكاة. <b>الزروع:</b> يوم الحصاد، 10% أو 5%. <b>الأنعام:</b> جدول حسب العدد. <b>العقارات:</b> حسب النية. <b>الفطر:</b> صاع عن كل فرد. <b>الأسهم:</b> للتجارة على القيمة السوقية، للاستثمار على الأرباح. <b>التجارة:</b> بضاعة + كاش + ديون لك - ديون عليك، ثم ÷ 40.</p>
+<p>كل حاسبة ليها صفحة مستقلة فيها شرح كامل وأمثلة وأسئلة شائعة، عشان توصل لها من القايمة اللي فوق أو من هنا: <a href="zakat-mal.html">المال</a> | <a href="zakat-zuroo.html">الزروع</a> | <a href="zakat-anam.html">الأنعام</a> | <a href="zakat-aqarat.html">العقارات</a> | <a href="zakat-fitr.html">الفطر</a> | <a href="zakat-ashum.html">الأسهم</a> | <a href="zakat-tijara.html">التجارة</a></p>
+<div class="note">⚠️ <b>تنبيه شرعي:</b> الحاسبة مبنية على قول جمهور الفقهاء وفتاوى دار الإفتاء المصرية. الأسعار والنصاب يتغيران. عند الحالات الخاصة (شركة، أسهم، عقارات كتير) اسأل أهل العلم.</div></div>
+<div class="card"><h2>أسئلة شائعة</h2>
+<h3>هل الشقة اللي ساكن فيها عليها زكاة؟</h3><p>لا. بيت السكن والعربية الخاصة لا زكاة فيها.</p>
+<h3>هل الفلوس في البنك عليها زكاة؟</h3><p>أيوه، كل الفلوس في البنك والبوسطة والمحفظة مال، تجب فيها الزكاة إذا بلغت النصاب وحال عليها الحول.</p>
+<h3>هل زكاة الفطر تخرج فلوس ولا حبوب؟</h3><p>الأصل حبوب، ودار الإفتاء في مصر تجيز إخراجها فلوس بقيمة الصاع، لأنها أنفع للفقير في زماننا. في الحاسبة تقدر تحسب بالكيلو وبالفلوس.</p>
+<h3>هل أخرج الزكاة في رمضان؟</h3><p>يجوز تعجيلها في رمضان، لكن الأصل أن لها حولها الخاص. كثير من الناس يثبتون حولهم في رمضان للتسهيل.</p></div>
+<script>
+function fmt(n){return Math.round(n).toLocaleString('ar-EG')}
+function showTab(t){['mal','zuroo','anam','aqar','fitr','ashum','tijara'].forEach(k=>{let el=document.getElementById('tab-'+k); if(el) el.style.display=(k==t?'block':'none')}); document.querySelectorAll('.tabbtn').forEach(b=>b.classList.remove('active')); let btn=document.getElementById('btn-'+t); if(btn) btn.classList.add('active'); window.scrollTo({top:320,behavior:'smooth'})}
+function calcMal(){
+ let cash=+document.getElementById('cash').value||0, g24=+document.getElementById('gold24').value||0, gp=+document.getElementById('goldPrice').value||0, sg=+document.getElementById('silverG').value||0, sp=+document.getElementById('silverPrice').value||0, debts=+document.getElementById('debts').value||0;
+ let goldVal=g24*gp, silverVal=sg*sp, total=cash+goldVal+silverVal, net=total-debts;
+ let type=document.getElementById('nisabType').value, nisab=0, lbl='';
+ if(type=='gold21'){let p21=gp*21/24; nisab=85*p21; lbl='85 جرام ذهب عيار 21'} else if(type=='gold24'){nisab=85*gp; lbl='85 جرام ذهب عيار 24'} else {nisab=595*sp; lbl='595 جرام فضة'}
+ let haul=document.getElementById('haul').checked; let zakat=net*0.025;
+ let h=`<div class="result"><b>إجمالي ما تملك:</b> ${fmt(total)} جنيه<br><b>بعد خصم الديون:</b> ${fmt(net)} جنيه<br><b>النصاب (${lbl}):</b> ${fmt(nisab)} جنيه<br>`;
+ if(!haul) h+=`<b>النتيجة:</b> لم يمر الحول، لا تجب الزكاة الآن.`;
+ else if(net<nisab) h+=`<b>النتيجة:</b> ❌ لم يبلغ النصاب، لا زكاة عليك. ينقصك ${fmt(nisab-net)} جنيه.`;
+ else h+=`<b>النتيجة:</b> ✅ بلغت النصاب وحال الحول<br><b style="font-size:22px;color:#065f46">زكاتك = ${fmt(zakat)} جنيه ( ${fmt(net)} ÷ 40 )</b>`;
+ h+=`</div>`; document.getElementById('resMal').innerHTML=h;
+}
+function calcZuroo(){
+ let kg=+document.getElementById('cropKg').value||0, rate=+document.getElementById('irrig').value||0, nisab=+document.getElementById('cropNisab').value||0; let zakat=kg*rate/100;
+ let h=`<div class="result" style="background:#fffbeb"><b>محصولك:</b> ${fmt(kg)} كجم<br><b>النصاب:</b> ${nisab} كجم<br>`;
+ if(kg<nisab) h+=`<b>النتيجة:</b> ❌ لم يبلغ النصاب، لا زكاة.`;
+ else h+=`<b>النتيجة:</b> ✅ بلغ النصاب<br><b style="font-size:22px">زكاتك = ${fmt(zakat)} كجم (${rate}% من المحصول)</b><br>تخرج يوم الحصاد.`;
+ h+=`</div>`; document.getElementById('resZuroo').innerHTML=h;
+}
+function calcAnam(){
+ let type=document.getElementById('animalType').value, n=+document.getElementById('animalCount').value||0, saima=document.getElementById('saima').checked, haul=document.getElementById('haul2').checked; let res='';
+ if(!saima) res='❌ ليست سائمة (معلوفة طول السنة). زكاتها ليست كأنعام، بل إذا كانت للتجارة تزكي قيمتها 2.5% كعروض تجارة.';
+ else if(!haul) res='لم يمر الحول، انتظر تمام الحول الهجري.';
+ else if(type=='camel'){ if(n<5) res='❌ أقل من 5، لا زكاة.'; else if(n<=9) res='شاة واحدة'; else if(n<=14) res='شاتان'; else if(n<=19) res='3 شياه'; else if(n<=24) res='4 شياه'; else if(n<=35) res='بنت مخاض (أنثى إبل عمرها سنة)'; else if(n<=45) res='بنت لبون (عمرها سنتان)'; else if(n<=60) res='حِقَّة (عمرها 3 سنوات)'; else if(n<=75) res='جَذَعَة (عمرها 4 سنوات)'; else if(n<=90) res='بنتا لبون'; else if(n<=120) res='حِقَّتان'; else res=`في كل 40 بنت لبون، وفي كل 50 حِقَّة. مثال: ${n} جمل يُحسب بهذه القاعدة`; }
+ else if(type=='cow'){ if(n<30) res='❌ أقل من 30، لا زكاة.'; else {let best=''; for(let x=0;x<=n/30;x++){for(let y=0;y<=n/40;y++){if(x*30+y*40==n) best=`${x} تبيع + ${y} مسنة`;}} if(!best){let y=Math.floor(n/40), rem=n-y*40; best=`تقريباً ${y} مسنة + ${Math.floor(rem/30)} تبيع (راجع أهل العلم للباقي)`;} res=best;} }
+ else { if(n<40) res='❌ أقل من 40، لا زكاة.'; else if(n<=120) res='شاة واحدة'; else if(n<=200) res='شاتان'; else if(n<=399) res='3 شياه'; else res=`${Math.floor(n/100)} شياه (في كل 100 شاة)`; }
+ document.getElementById('resAnam').innerHTML=`<div class="result" style="background:#f5f3ff"><b>عددك:</b> ${n}<br><b>زكاتك:</b> ${res}</div>`;
+}
+function calcAqar(){
+ let type=document.getElementById('aqarType').value, val=+document.getElementById('aqarValue').value||0, rent=+document.getElementById('aqarRentSaved').value||0, gold21=+document.getElementById('aqarGold21').value||0, debts=+document.getElementById('aqarDebts').value||0, haul=document.getElementById('aqarHaul').checked; let nisab=gold21?85*gold21:0; let h='<div class="result" style="background:#ecfeff">';
+ if(type=='sakan'||type=='ard_sakan'){ h+='<b>النتيجة:</b> ❌ لا زكاة في قيمة العقار نفسه، لأنه للسكن والاستعمال.'; }
+ else if(type=='ijar'){ let net=rent-debts; if(!haul) h+='لم يمر الحول على الإيجار المدخر.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>الإيجار المدخر:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>الإيجار المدخر:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = ${fmt(net*0.025)} جنيه</b><br>الزكاة على الإيجار فقط، مش على قيمة الشقة.`; }
+ else { let net=val-debts; if(!haul) h+='لم يمر الحول، انتظر تمام الحول.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = ${fmt(net*0.025)} جنيه ( ${fmt(net)} ÷ 40 )</b><br>تُقوَّم كل سنة بسعر السوق يوم الحول.`; }
+ h+='</div>'; document.getElementById('resAqar').innerHTML=h;
+}
+function calcFitr(){
+ let persons=+document.getElementById('fitrPersons').value||0, kgPer=+document.getElementById('fitrKgPer').value||3, price=+document.getElementById('fitrPrice').value||0;
+ let totalKg=persons*kgPer, totalCash=totalKg*price;
+ let h=`<div class="result" style="background:#fef3c7"><b>عدد الأفراد:</b> ${persons}<br><b>إجمالي الحبوب:</b> ${fmt(totalKg)} كيلو ( ${persons} × ${kgPer} كيلو )<br>`;
+ if(!price) h+=`<b>النتيجة:</b> أخرج ${fmt(totalKg)} كيلو من غالب قوت البلد (رز أو قمح أو تمر) عن أسرتك.`;
+ else h+=`<b>النتيجة:</b> ✅ <b style="font-size:22px">زكاة الفطر = ${fmt(totalCash)} جنيه</b> (${fmt(totalKg)} كيلو × ${fmt(price)} جنيه)<br>تخرج قبل صلاة العيد، ويجوز قبلها بيوم أو يومين.`;
+ h+=`</div>`; document.getElementById('resFitr').innerHTML=h;
+}
+function calcAshum(){
+ let type=document.getElementById('ashumType').value, val=+document.getElementById('ashumValue').value||0, div=+document.getElementById('ashumDiv').value||0, cash=+document.getElementById('ashumCash').value||0, debts=+document.getElementById('ashumDebts').value||0, gold21=+document.getElementById('ashumGold21').value||0, haul=document.getElementById('ashumHaul').checked; let nisab=gold21?85*gold21:0;
+ let base = type=='tijara' ? (val+div+cash-debts) : (div+cash-debts);
+ let h='<div class="result" style="background:#dbeafe">';
+ if(!haul) h+='لم يمر الحول، انتظر تمام الحول.';
+ else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.';
+ else if(base<nisab) h+=`<b>الوعاء الزكوي:</b> ${fmt(base)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`;
+ else { h+=`<b>الوعاء الزكوي:</b> ${fmt(base)} جنيه<br><b style="font-size:22px">زكاتك = ${fmt(base*0.025)} جنيه</b><br>`; if(type=='tijara') h+='حُسبت على القيمة السوقية للأسهم + الأرباح + الكاش، لأنها للتجارة.'; else h+='حُسبت على الأرباح المدخرة + الكاش، لأنها للاستثمار. لو شركتك شركة تجارية خالصة، الأفضل تحسب على القيمة السوقية وتراجع أهل العلم.'; }
+ h+='</div>'; document.getElementById('resAshum').innerHTML=h;
+}
+function calcTijara(){
+ let goods=+document.getElementById('tijaraGoods').value||0, cash=+document.getElementById('tijaraCash').value||0, recv=+document.getElementById('tijaraRecv').value||0, debts=+document.getElementById('tijaraDebts').value||0, gold21=+document.getElementById('tijaraGold21').value||0, haul=document.getElementById('tijaraHaul').checked; let nisab=gold21?85*gold21:0; let net=goods+cash+recv-debts;
+ let h='<div class="result" style="background:#dcfce7">';
+ if(!haul) h+='لم يمر الحول، انتظر تمام الحول.';
+ else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.';
+ else if(net<nisab) h+=`<b>الصافي:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`;
+ else h+=`<b>بضاعة:</b> ${fmt(goods)} + <b>كاش:</b> ${fmt(cash)} + <b>ديون لك:</b> ${fmt(recv)} - <b>ديون عليك:</b> ${fmt(debts)} = <b>الصافي ${fmt(net)} جنيه</b><br><b style="font-size:22px">زكاتك = ${fmt(net*0.025)} جنيه ( ${fmt(net)} ÷ 40 )</b>`;
+ h+='</div>'; document.getElementById('resTijara').innerHTML=h;
+}
+</script>
+</div>
+<footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a></footer>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})};</script>
+</body></html>

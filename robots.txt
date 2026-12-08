@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magdymo.github.io/zakat/sitemap.xml
