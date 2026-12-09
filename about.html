@@ -14,8 +14,125 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-ra
 .result{margin-top:14px;padding:14px;border-radius:12px;background:#ecfdf5} footer{text-align:center;color:#6b7280;font-size:13px;padding:24px;line-height:1.8}
 .hero{background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;text-align:center} .hero h2{color:#fff}
 </style></head><body>
-<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي وبالجنيه</p></div>
-<nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="active">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav><div class="wrap"><div class='card'><h2>من نحن</h2><p>نحن موقع <b>حاسبة الزكاة - احسبها صح</b>، موقع تعليمي مجاني باللغة العربية، هدفه تبسيط حساب الزكاة: المال، الذهب، الزروع، المواشي، العقارات، الفطر، الأسهم، عروض التجارة.</p><p>نعتمد على قول جمهور الفقهاء وفتاوى دار الإفتاء المصرية، ونوضح الخلاف عندما يكون موجوداً.</p><p>لا نجمع بيانات شخصية، والحاسبة تعمل على جهازك فقط. لا نطلب تسجيل دخول ولا أرقام بطاقات.</p><p>للتواصل: راجع صفحة <a href='contact.html'>اتصل بنا</a>.</p></div></div>
+<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي و<span class="cur-label">بالجنيه</span></p></div>
+<nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="active">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav>
+<div style="background:#fff;border-bottom:1px solid #e5e7eb;padding:10px;text-align:center;position:sticky;top:44px;z-index:9">
+  <label style="font-weight:800;font-size:15px">💱 اختر عملتك: </label>
+  <select id="currencySelect" onchange="changeCurrency(this.value)" style="width:auto;min-width:210px;display:inline-block;padding:9px 12px;border:2px solid #065f46;border-radius:999px;font-weight:800;font-size:15px;background:#ecfdf5">
+    <option value="EGP">🇪🇬 مصر - جنيه مصري</option>
+    <option value="SAR">🇸🇦 السعودية - ريال سعودي</option>
+    <option value="AED">🇦🇪 الإمارات - درهم إماراتي</option>
+    <option value="QAR">🇶🇦 قطر - ريال قطري</option>
+    <option value="KWD">🇰🇼 الكويت - دينار كويتي</option>
+    <option value="BHD">🇧🇭 البحرين - دينار بحريني</option>
+    <option value="OMR">🇴🇲 عمان - ريال عماني</option>
+    <option value="JOD">🇯🇴 الأردن - دينار أردني</option>
+    <option value="MAD">🇲🇦 المغرب - درهم مغربي</option>
+    <option value="DZD">🇩🇿 الجزائر - دينار جزائري</option>
+    <option value="TND">🇹🇳 تونس - دينار تونسي</option>
+    <option value="LYD">🇱🇾 ليبيا - دينار ليبي</option>
+    <option value="LBP">🇱🇧 لبنان - ليرة لبنانية</option>
+    <option value="IQD">🇮🇶 العراق - دينار عراقي</option>
+    <option value="YER">🇾🇪 اليمن - ريال يمني</option>
+    <option value="SYP">🇸🇾 سوريا - ليرة سورية</option>
+    <option value="SDG">🇸🇩 السودان - جنيه سوداني</option>
+    <option value="ILS">🇵🇸 فلسطين - شيكل</option>
+    <option value="MRU">🇲🇷 موريتانيا - أوقية</option>
+    <option value="SOS">🇸🇴 الصومال - شلن صومالي</option>
+  </select>
+  <div id="curHint" style="font-size:12px;color:#065f46;margin-top:4px">كل الحسابات الآن بالجنيه المصري - اكتب أرقامك بنفس العملة.</div>
+  <div id="curChangedNote" style="display:none;background:#fef3c7;padding:6px 10px;border-radius:999px;font-size:13px;margin-top:6px">✅ تم تغيير العملة - أعد الحساب عشان تطلع النتيجة بالعملة الجديدة.</div>
+</div>
+<div class="wrap"><div class='card'><h2>من نحن</h2><p>نحن موقع <b>حاسبة الزكاة - احسبها صح</b>، موقع تعليمي مجاني باللغة العربية، هدفه تبسيط حساب الزكاة: المال، الذهب، الزروع، المواشي، العقارات، الفطر، الأسهم، عروض التجارة.</p><p>نعتمد على قول جمهور الفقهاء وفتاوى دار الإفتاء المصرية، ونوضح الخلاف عندما يكون موجوداً.</p><p>لا نجمع بيانات شخصية، والحاسبة تعمل على جهازك فقط. لا نطلب تسجيل دخول ولا أرقام بطاقات.</p><p>للتواصل: راجع صفحة <a href='contact.html'>اتصل بنا</a>.</p></div></div>
 <footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a></footer>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})};</script>
+
+<script>
+// ===== نظام العملات - كل الدول العربية =====
+const CURRENCIES = {
+  EGP:{name:'جنيه مصري', short:'جنيه', gold21:5600, rice:35},
+  SAR:{name:'ريال سعودي', short:'ريال', gold21:350, rice:15},
+  AED:{name:'درهم إماراتي', short:'درهم', gold21:340, rice:14},
+  QAR:{name:'ريال قطري', short:'ريال', gold21:350, rice:16},
+  KWD:{name:'دينار كويتي', short:'دينار', gold21:28, rice:1.2},
+  BHD:{name:'دينار بحريني', short:'دينار', gold21:35, rice:1.5},
+  OMR:{name:'ريال عماني', short:'ريال', gold21:36, rice:1.6},
+  JOD:{name:'دينار أردني', short:'دينار', gold21:66, rice:1.2},
+  MAD:{name:'درهم مغربي', short:'درهم', gold21:850, rice:18},
+  DZD:{name:'دينار جزائري', short:'دينار', gold21:21000, rice:250},
+  TND:{name:'دينار تونسي', short:'دينار', gold21:290, rice:5},
+  LYD:{name:'دينار ليبي', short:'دينار', gold21:450, rice:8},
+  LBP:{name:'ليرة لبنانية', short:'ليرة', gold21:8500000, rice:150000},
+  IQD:{name:'دينار عراقي', short:'دينار', gold21:125000, rice:2500},
+  YER:{name:'ريال يمني', short:'ريال', gold21:23000, rice:1500},
+  SYP:{name:'ليرة سورية', short:'ليرة', gold21:1200000, rice:15000},
+  SDG:{name:'جنيه سوداني', short:'جنيه', gold21:56000, rice:2500},
+  ILS:{name:'شيكل', short:'شيكل', gold21:340, rice:12},
+  MRU:{name:'أوقية موريتانية', short:'أوقية', gold21:3700, rice:120},
+  SOS:{name:'شلن صومالي', short:'شلن', gold21:54000, rice:2500}
+};
+function getCurCode(){ return localStorage.getItem('zakat_currency') || 'EGP'; }
+function getCur(){ return CURRENCIES[getCurCode()] || CURRENCIES.EGP; }
+function getCurName(){ return getCur().name; }
+function getCurShort(){ return getCur().short; }
+function applyCurrency(){
+  let code = getCurCode();
+  let cur = getCur();
+  // 1) تحديث زرار الاختيار
+  let sel = document.getElementById('currencySelect');
+  if(sel) sel.value = code;
+  // 2) تحديث كل الأماكن اللي فيها بالجنيه
+  document.querySelectorAll('.cur-label').forEach(el=>{ el.textContent = 'ب' + cur.name; });
+  document.querySelectorAll('.cur-short').forEach(el=>{ el.textContent = cur.short; });
+  document.querySelectorAll('.cur-name').forEach(el=>{ el.textContent = cur.name; });
+  // 3) تحديث أمثلة سعر الذهب والرز حسب العملة
+  let goldInputs = ['goldPrice','aqarGold21','ashumGold21','tijaraGold21'];
+  goldInputs.forEach(id=>{ let inp=document.getElementById(id); if(inp && !inp.value) inp.placeholder = 'مثال: ' + cur.gold21 + ' ' + cur.name; });
+  let fitrPrice = document.getElementById('fitrPrice'); if(fitrPrice && !fitrPrice.value) fitrPrice.placeholder = 'مثال: ' + cur.rice + ' ' + cur.name;
+  // 4) تحديث النتائج اللي اتحسبت قبل كده - استبدال كلمة جنيه بالعملة الجديدة
+  document.querySelectorAll('[id^="res"]').forEach(div=>{
+    if(div.dataset.orig) div.innerHTML = div.dataset.orig.replaceAll('جنيه', cur.name).replaceAll('بالجنيه', 'ب' + cur.name);
+  });
+  // 5) تحديث نص التنبيه تحت زرار العملة
+  let hint = document.getElementById('curHint'); if(hint) hint.textContent = 'كل الحسابات الآن ب' + cur.name + ' - اكتب أرقامك بنفس العملة.';
+}
+function changeCurrency(code){
+  localStorage.setItem('zakat_currency', code);
+  // حفظ النسخة الأصلية للنتائج قبل الاستبدال لأول مرة
+  document.querySelectorAll('[id^="res"]').forEach(div=>{ if(!div.dataset.orig) div.dataset.orig = div.innerHTML; });
+  applyCurrency();
+  // إعادة حساب تلقائي لو فيه نتيجة معروضة؟ ننبه المستخدم
+  let note = document.getElementById('curChangedNote');
+  if(note){ note.style.display='block'; setTimeout(()=>{ note.style.display='none'; }, 3000); }
+}
+// تغليف دوال الحساب الأصلية عشان النتيجة تطلع بالعملة الجديدة
+function wrapCalc(fnName, resId){
+  let orig = window[fnName];
+  if(!orig || orig._wrapped) return;
+  let wrapped = function(){
+    let r = orig.apply(this, arguments);
+    let div = document.getElementById(resId);
+    if(div){
+      if(!div.dataset.orig) div.dataset.orig = div.innerHTML;
+      // استبدال كلمة جنيه بالعملة المختارة في النتيجة فقط
+      let cur = getCur();
+      div.innerHTML = div.dataset.orig.replaceAll('جنيه', cur.name).replaceAll('بالجنيه', 'ب' + cur.name);
+      // حفظ النسخة المحدثة كأصل للمرة الجاية؟ لا، نرجع للأصل الإنجليزي الأصلي دائماً
+    }
+    return r;
+  };
+  wrapped._wrapped = true;
+  window[fnName] = wrapped;
+}
+document.addEventListener('DOMContentLoaded', ()=>{
+  applyCurrency();
+  ['calcMal','calcZuroo','calcAnam','calcAqar','calcFitr','calcAshum','calcTijara'].forEach((fn,i)=>{
+    let ids=['resMal','resZuroo','resAnam','resAqar','resFitr','resAshum','resTijara'];
+    wrapCalc(fn, ids[i]);
+  });
+  // لو غير العملة، النتائج القديمة تتحدث
+  let sel=document.getElementById('currencySelect');
+  if(sel) sel.addEventListener('change', ()=>changeCurrency(sel.value));
+});
+</script>
 </body></html>
