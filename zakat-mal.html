@@ -43,7 +43,7 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-ra
   <div id="curHint" style="font-size:13px;color:#065f46;margin-top:6px">كل الحسابات الآن بالجنيه المصري - اكتب أرقامك بنفس العملة.</div>
   <div id="curChangedNote" style="display:none;background:#fef3c7;padding:6px 10px;border-radius:999px;font-size:13px;margin-top:6px">✅ تم تغيير العملة - اضغط احسب تاني عشان تطلع النتيجة بالعملة الجديدة.</div>
 </div>
-<div class="wrap"><div class="card"><h2>زكاة المال والذهب والفضة - 2.5%</h2><div class="note">اجمع كل ما تملك واطرح الديون. لو بلغ النصاب ومر حول هجري، الزكاة = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">الصافي ÷ 40</span>. النصاب 85 جرام ذهب عيار 21 أو 595 جرام فضة.</div>
+<div class="wrap"><div class="card"><h2>زكاة المال والذهب والفضة - 2.5%</h2><div class="note">اجمع كل ما تملك واطرح الديون. لو بلغ النصاب ومر حول هجري، الزكاة = الصافي ÷ 40 (اقسم المبلغ على 40). النصاب 85 جرام ذهب عيار 21 أو 595 جرام فضة.</div>
 <label>💵 كاش في البيت + البنك + المحفظة (<span class="cur-label"><span class="cur-label">بالجنيه</span></span>)</label><input id="cash" type="number" placeholder="مثال: 150000">
 <label>🟡 ذهب عيار 24 (بالجرام) - تحويل: جرام 21 = جرام 24 × 0.875 ، جرام 18 = جرام 24 × 0.75</label><input id="gold24" type="number" placeholder="مثال: 50">
 <label>سعر جرام الذهب عيار 24 اليوم</label><input id="goldPrice" type="number" placeholder="مثال: 6500">
@@ -60,10 +60,20 @@ function calcMal(){
  let type=document.getElementById('nisabType').value, nisab=0, lbl='';
  if(type=='gold21'){let p21=gp*21/24; nisab=85*p21; lbl='85 جرام ذهب عيار 21'} else if(type=='gold24'){nisab=85*gp; lbl='85 جرام ذهب عيار 24'} else {nisab=595*sp; lbl='595 جرام فضة'}
  let haul=document.getElementById('haul').checked; let zakat=net*0.025;
- let h=`<div class="result"><b>إجمالي ما تملك:</b> <span dir="ltr">${fmt(total)}</span> جنيه<br><b>بعد خصم الديون:</b> <span dir="ltr">${fmt(net)}</span> جنيه<br><b>النصاب (${lbl}):</b> ${fmt(nisab)} جنيه<br>`;
- if(!haul) h+=`<b>النتيجة:</b> لم يمر الحول، لا تجب الزكاة الآن.`;
- else if(net<nisab) h+=`<b>النتيجة:</b> ❌ لم يبلغ النصاب، لا زكاة عليك. ينقصك ${fmt(nisab-net)} جنيه.`;
- else h+=`<b>النتيجة:</b> ✅ بلغت النصاب وحال الحول<br><b style="font-size:22px;color:#065f46">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(net)} ÷ 40 = ${fmt(zakat)}</span></b>`;
+ // الحل النهائي لمشكلة انعكاس الأرقام: فصل العربي عن الأرقام تماماً
+ // كل سطر: الاسم عربي على اليمين، والرقم لوحده في span LTR، والعملة بعده
+ // المعادلة في سطر مستقل LTR بالكامل، بدون أي كلمة عربية جواها
+ let h=`<div class="result" style="text-align:right">`
+ + `<div style="display:flex;justify-content:space-between;gap:8px;padding:4px 0"><span>إجمالي ما تملك:</span><span><span dir="ltr" style="unicode-bidi:isolate">`+fmt(total)+`</span> جنيه</span></div>`
+ + `<div style="display:flex;justify-content:space-between;gap:8px;padding:4px 0"><span>بعد خصم الديون:</span><span><span dir="ltr" style="unicode-bidi:isolate">`+fmt(net)+`</span> جنيه</span></div>`
+ + `<div style="display:flex;justify-content:space-between;gap:8px;padding:4px 0"><span>النصاب:</span><span><span dir="ltr" style="unicode-bidi:isolate">`+fmt(nisab)+`</span> جنيه</span></div>`
+ + `<div style="text-align:center;font-size:12px;color:#666">`+lbl+`</div><hr>`;
+ if(!haul) h+=`<div style="text-align:center"><b>النتيجة:</b> لم يمر الحول، لا تجب الزكاة الآن.</div>`;
+ else if(net<nisab) h+=`<div style="text-align:center"><b>النتيجة:</b> ❌ لم يبلغ النصاب، لا زكاة عليك.<br>ينقصك <span dir="ltr" style="unicode-bidi:isolate">`+fmt(nisab-net)+`</span> جنيه</div>`;
+ else h+=`<div style="text-align:center"><b>النتيجة:</b> ✅ بلغت النصاب وحال الحول</div>`
+ + `<div style="text-align:center;font-size:22px;color:#065f46;margin-top:10px;font-weight:900">زكاتك = <span dir="ltr" style="unicode-bidi:isolate">`+fmt(zakat)+`</span> جنيه</div>`
+ + `<div dir="ltr" style="text-align:center;background:#fff;border:1px dashed #065f46;padding:10px;border-radius:10px;margin-top:10px;direction:ltr;unicode-bidi:isolate;font-size:18px;font-weight:800">`+fmt(net)+` ÷ 40 = `+fmt(zakat)+`</div>`
+ + `<div style="text-align:center;font-size:12px;color:#666;margin-top:4px">الحساب: المبلغ ÷ 40</div>`;
  h+=`</div>`; document.getElementById('resMal').innerHTML=h;
 }
 function calcZuroo(){
@@ -86,7 +96,7 @@ function calcAqar(){
  let type=document.getElementById('aqarType').value, val=+document.getElementById('aqarValue').value||0, rent=+document.getElementById('aqarRentSaved').value||0, gold21=+document.getElementById('aqarGold21').value||0, debts=+document.getElementById('aqarDebts').value||0, haul=document.getElementById('aqarHaul').checked; let nisab=gold21?85*gold21:0; let h='<div class="result" style="background:#ecfeff">';
  if(type=='sakan'||type=='ard_sakan'){ h+='<b>النتيجة:</b> ❌ لا زكاة في قيمة العقار نفسه، لأنه للسكن والاستعمال.'; }
  else if(type=='ijar'){ let net=rent-debts; if(!haul) h+='لم يمر الحول على الإيجار المدخر.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>الإيجار المدخر:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>الإيجار المدخر:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = ${fmt(net*0.025)} جنيه</b><br>الزكاة على الإيجار فقط، مش على قيمة الشقة.`; }
- else { let net=val-debts; if(!haul) h+='لم يمر الحول، انتظر تمام الحول.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(net)} ÷ 40 = ${fmt(zakat)}</span></b><br>تُقوَّم كل سنة بسعر السوق يوم الحول.`; }
+ else { let net=val-debts; if(!haul) h+='لم يمر الحول، انتظر تمام الحول.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate">${fmt(zakat)}</span> جنيه</div><div dir="ltr" style="text-align:center;background:#fff;border:1px dashed #065f46;padding:8px;border-radius:8px;margin-top:8px;direction:ltr;unicode-bidi:isolate">${fmt(net)} ÷ 40 = ${fmt(zakat)}</div><div</b><br>تُقوَّم كل سنة بسعر السوق يوم الحول.`; }
  h+='</div>'; document.getElementById('resAqar').innerHTML=h;
 }
 function calcFitr(){
@@ -113,7 +123,7 @@ function calcTijara(){
  if(!haul) h+='لم يمر الحول، انتظر تمام الحول.';
  else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.';
  else if(net<nisab) h+=`<b>الصافي:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`;
- else h+=`<b>بضاعة:</b> ${fmt(goods)} + <b>كاش:</b> ${fmt(cash)} + <b>ديون لك:</b> ${fmt(recv)} - <b>ديون عليك:</b> ${fmt(debts)} = <b>الصافي ${fmt(net)} جنيه</b><br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(net)} ÷ 40 = ${fmt(zakat)}</span></b>`;
+ else h+=`<b>بضاعة:</b> ${fmt(goods)} + <b>كاش:</b> ${fmt(cash)} + <b>ديون لك:</b> ${fmt(recv)} - <b>ديون عليك:</b> ${fmt(debts)} = <b>الصافي ${fmt(net)} جنيه</b><br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate">${fmt(zakat)}</span> جنيه</div><div dir="ltr" style="text-align:center;background:#fff;border:1px dashed #065f46;padding:8px;border-radius:8px;margin-top:8px;direction:ltr;unicode-bidi:isolate">${fmt(net)} ÷ 40 = ${fmt(zakat)}</div><div</b>`;
  h+='</div>'; document.getElementById('resTijara').innerHTML=h;
 }
 </script></div>
