@@ -13,43 +13,16 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-ra
 .tabbtn{border:0;padding:11px 16px;border-radius:999px;font-weight:800;cursor:pointer;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08)} .tabbtn.active{background:#facc15}
 .result{margin-top:14px;padding:14px;border-radius:12px;background:#ecfdf5} footer{text-align:center;color:#6b7280;font-size:13px;padding:24px;line-height:1.8}
 .hero{background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;text-align:center} .hero h2{color:#fff}
-</style></head><body>
-<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي و<span class="cur-label">بالجنيه</span></p></div>
-<nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="active">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav>
-<div style="background:#fff;border-bottom:1px solid #e5e7eb;padding:10px;text-align:center;position:sticky;top:44px;z-index:9">
-  <label style="font-weight:800;font-size:15px">💱 اختر عملتك: </label>
-  <select id="currencySelect" onchange="changeCurrency(this.value)" style="width:auto;min-width:210px;display:inline-block;padding:9px 12px;border:2px solid #065f46;border-radius:999px;font-weight:800;font-size:15px;background:#ecfdf5">
-    <option value="EGP">🇪🇬 مصر - جنيه مصري</option>
-    <option value="SAR">🇸🇦 السعودية - ريال سعودي</option>
-    <option value="AED">🇦🇪 الإمارات - درهم إماراتي</option>
-    <option value="QAR">🇶🇦 قطر - ريال قطري</option>
-    <option value="KWD">🇰🇼 الكويت - دينار كويتي</option>
-    <option value="BHD">🇧🇭 البحرين - دينار بحريني</option>
-    <option value="OMR">🇴🇲 عمان - ريال عماني</option>
-    <option value="JOD">🇯🇴 الأردن - دينار أردني</option>
-    <option value="MAD">🇲🇦 المغرب - درهم مغربي</option>
-    <option value="DZD">🇩🇿 الجزائر - دينار جزائري</option>
-    <option value="TND">🇹🇳 تونس - دينار تونسي</option>
-    <option value="LYD">🇱🇾 ليبيا - دينار ليبي</option>
-    <option value="LBP">🇱🇧 لبنان - ليرة لبنانية</option>
-    <option value="IQD">🇮🇶 العراق - دينار عراقي</option>
-    <option value="YER">🇾🇪 اليمن - ريال يمني</option>
-    <option value="SYP">🇸🇾 سوريا - ليرة سورية</option>
-    <option value="SDG">🇸🇩 السودان - جنيه سوداني</option>
-    <option value="ILS">🇵🇸 فلسطين - شيكل</option>
-    <option value="MRU">🇲🇷 موريتانيا - أوقية</option>
-    <option value="SOS">🇸🇴 الصومال - شلن صومالي</option>
-  </select>
-  <div id="curHint" style="font-size:12px;color:#065f46;margin-top:4px">كل الحسابات الآن بالجنيه المصري - اكتب أرقامك بنفس العملة.</div>
-  <div id="curChangedNote" style="display:none;background:#fef3c7;padding:6px 10px;border-radius:999px;font-size:13px;margin-top:6px">✅ تم تغيير العملة - أعد الحساب عشان تطلع النتيجة بالعملة الجديدة.</div>
-</div>
-<div class="wrap"><div class="card"><h2>زكاة الفطر - عن كل فرد</h2><div class="note">تجب على كل مسلم، صاع عن كل فرد (حوالي 3 كيلو رز أو قمح). تخرج قبل صلاة العيد، ويجوز قبلها بيوم أو يومين.</div>
+.ltr-num{direction:ltr;unicode-bidi:isolate;display:inline-block} .result{font-size:16px} .result b{line-height:2} </style></head><body>
+<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي وبالجنيه</p></div>
+<nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="active">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav><div class="wrap"><div class="card"><h2>زكاة الفطر - عن كل فرد</h2><div class="note">تجب على كل مسلم، صاع عن كل فرد (حوالي 3 كيلو رز أو قمح). تخرج قبل صلاة العيد، ويجوز قبلها بيوم أو يومين.</div>
 <label>عدد أفراد الأسرة (بما فيهم الأطفال والمولود قبل غروب آخر يوم رمضان)</label><input id="fitrPersons" type="number" placeholder="مثال: 5">
 <label>نوع الحبوب</label><select id="fitrKind"><option>أرز</option><option>قمح</option><option>تمر</option><option>عدس / فول</option></select>
 <label>مقدار الصاع للفرد (بالكيلو) - الافتراضي 3 كيلو</label><input id="fitrKgPer" type="number" value="3">
-<label>سعر الكيلو اليوم (<span class="cur-label">بالجنيه</span>) - لو هتخرجها فلوس</label><input id="fitrPrice" type="number" placeholder="مثال: 35">
+<label>سعر الكيلو اليوم (بالجنيه) - لو هتخرجها فلوس</label><input id="fitrPrice" type="number" placeholder="مثال: 35">
 <button class="btn btn5" onclick="calcFitr()">احسب زكاة الفطر</button><div id="resFitr"></div></div><div class="card"><h2>زكاة الفطر - شرح كامل</h2><p>تجب على كل مسلم، حتى المولود قبل غروب آخر يوم رمضان. مقدارها صاع عن كل فرد، حوالي 3 كيلو من غالب قوت البلد: رز، قمح، تمر.</p><h3>هل تخرج فلوس؟</h3><p>الأصل حبوب، ودار الإفتاء المصرية تجيز إخراجها فلوس بقيمة الصاع، لأنها أنفع للفقير. في الحاسبة تقدر تحسب بالكيلو وبالفلوس.</p><h3>وقتها</h3><p>من غروب آخر يوم رمضان لحد قبل صلاة العيد. يجوز قبلها بيوم أو يومين. لو بعد الصلاة، تبقى صدقة.</p><h3>مثال</h3><p>أسرة 5 أفراد، كيلو الرز 35 جنيه. إجمالي الكيلو = 15 كيلو. إجمالي الفلوس = 525 جنيه.</p><p><b>لمن؟</b> للفقراء والمساكين.</p></div><div class="card"><h2>أسئلة شائعة</h2><p>راجع الصفحة الرئيسية فيها أسئلة عامة، وهنا شرح مفصل لهذا النوع فقط. عند الشك، راجع دار الإفتاء.</p><p><a href="index.html" class="btn" style="display:inline-block;width:auto;padding:10px 20px;text-decoration:none">← ارجع لكل الحاسبات</a></p></div><script>
-function fmt(n){return Math.round(n).toLocaleString('ar-EG')}
+function fmtEq(a,op,b,c){return '<span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">'+a+' '+op+' '+b+' = '+c+'</span>';}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
 function showTab(t){['mal','zuroo','anam','aqar','fitr','ashum','tijara'].forEach(k=>{let el=document.getElementById('tab-'+k); if(el) el.style.display=(k==t?'block':'none')}); document.querySelectorAll('.tabbtn').forEach(b=>b.classList.remove('active')); let btn=document.getElementById('btn-'+t); if(btn) btn.classList.add('active'); window.scrollTo({top:320,behavior:'smooth'})}
 function calcMal(){
  let cash=+document.getElementById('cash').value||0, g24=+document.getElementById('gold24').value||0, gp=+document.getElementById('goldPrice').value||0, sg=+document.getElementById('silverG').value||0, sp=+document.getElementById('silverPrice').value||0, debts=+document.getElementById('debts').value||0;
@@ -57,17 +30,17 @@ function calcMal(){
  let type=document.getElementById('nisabType').value, nisab=0, lbl='';
  if(type=='gold21'){let p21=gp*21/24; nisab=85*p21; lbl='85 جرام ذهب عيار 21'} else if(type=='gold24'){nisab=85*gp; lbl='85 جرام ذهب عيار 24'} else {nisab=595*sp; lbl='595 جرام فضة'}
  let haul=document.getElementById('haul').checked; let zakat=net*0.025;
- let h=`<div class="result"><b>إجمالي ما تملك:</b> ${fmt(total)} جنيه<br><b>بعد خصم الديون:</b> ${fmt(net)} جنيه<br><b>النصاب (${lbl}):</b> ${fmt(nisab)} جنيه<br>`;
+ let h=`<div class="result"><b>إجمالي ما تملك:</b> <span dir="ltr">${fmt(total)}</span> جنيه<br><b>بعد خصم الديون:</b> <span dir="ltr">${fmt(net)}</span> جنيه<br><b>النصاب (${lbl}):</b> <span dir="ltr">${fmt(nisab)}</span> جنيه<br>`;
  if(!haul) h+=`<b>النتيجة:</b> لم يمر الحول، لا تجب الزكاة الآن.`;
  else if(net<nisab) h+=`<b>النتيجة:</b> ❌ لم يبلغ النصاب، لا زكاة عليك. ينقصك ${fmt(nisab-net)} جنيه.`;
- else h+=`<b>النتيجة:</b> ✅ بلغت النصاب وحال الحول<br><b style="font-size:22px;color:#065f46">زكاتك = ${fmt(zakat)} جنيه ( ${fmt(net)} ÷ 40 )</b>`;
+ else h+=`<b>النتيجة:</b> ✅ بلغت النصاب وحال الحول<br><b style="font-size:22px;color:#065f46">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(net)} ÷ 40 = ${fmt(zakat)}</span></b>`;
  h+=`</div>`; document.getElementById('resMal').innerHTML=h;
 }
 function calcZuroo(){
  let kg=+document.getElementById('cropKg').value||0, rate=+document.getElementById('irrig').value||0, nisab=+document.getElementById('cropNisab').value||0; let zakat=kg*rate/100;
- let h=`<div class="result" style="background:#fffbeb"><b>محصولك:</b> ${fmt(kg)} كجم<br><b>النصاب:</b> ${nisab} كجم<br>`;
+ let h=`<div class="result" style="background:#fffbeb"><b>محصولك:</b> <span dir="ltr">${fmt(kg)}</span> كجم<br><b>النصاب:</b> <span dir="ltr">${nisab}</span> كجم<br>`;
  if(kg<nisab) h+=`<b>النتيجة:</b> ❌ لم يبلغ النصاب، لا زكاة.`;
- else h+=`<b>النتيجة:</b> ✅ بلغ النصاب<br><b style="font-size:22px">زكاتك = ${fmt(zakat)} كجم (${rate}% من المحصول)</b><br>تخرج يوم الحصاد.`;
+ else h+=`<b>النتيجة:</b> ✅ بلغ النصاب<br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(kg)} × ${rate}% = ${fmt(zakat)}</span> كجم</b><br>تخرج يوم الحصاد.`;
  h+=`</div>`; document.getElementById('resZuroo').innerHTML=h;
 }
 function calcAnam(){
@@ -83,7 +56,7 @@ function calcAqar(){
  let type=document.getElementById('aqarType').value, val=+document.getElementById('aqarValue').value||0, rent=+document.getElementById('aqarRentSaved').value||0, gold21=+document.getElementById('aqarGold21').value||0, debts=+document.getElementById('aqarDebts').value||0, haul=document.getElementById('aqarHaul').checked; let nisab=gold21?85*gold21:0; let h='<div class="result" style="background:#ecfeff">';
  if(type=='sakan'||type=='ard_sakan'){ h+='<b>النتيجة:</b> ❌ لا زكاة في قيمة العقار نفسه، لأنه للسكن والاستعمال.'; }
  else if(type=='ijar'){ let net=rent-debts; if(!haul) h+='لم يمر الحول على الإيجار المدخر.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>الإيجار المدخر:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>الإيجار المدخر:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = ${fmt(net*0.025)} جنيه</b><br>الزكاة على الإيجار فقط، مش على قيمة الشقة.`; }
- else { let net=val-debts; if(!haul) h+='لم يمر الحول، انتظر تمام الحول.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = ${fmt(net*0.025)} جنيه ( ${fmt(net)} ÷ 40 )</b><br>تُقوَّم كل سنة بسعر السوق يوم الحول.`; }
+ else { let net=val-debts; if(!haul) h+='لم يمر الحول، انتظر تمام الحول.'; else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.'; else if(net<nisab) h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`; else h+=`<b>القيمة بعد الديون:</b> ${fmt(net)} جنيه<br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(net)} ÷ 40 = ${fmt(net*0.025)}</span></b><br>تُقوَّم كل سنة بسعر السوق يوم الحول.`; }
  h+='</div>'; document.getElementById('resAqar').innerHTML=h;
 }
 function calcFitr(){
@@ -91,7 +64,7 @@ function calcFitr(){
  let totalKg=persons*kgPer, totalCash=totalKg*price;
  let h=`<div class="result" style="background:#fef3c7"><b>عدد الأفراد:</b> ${persons}<br><b>إجمالي الحبوب:</b> ${fmt(totalKg)} كيلو ( ${persons} × ${kgPer} كيلو )<br>`;
  if(!price) h+=`<b>النتيجة:</b> أخرج ${fmt(totalKg)} كيلو من غالب قوت البلد (رز أو قمح أو تمر) عن أسرتك.`;
- else h+=`<b>النتيجة:</b> ✅ <b style="font-size:22px">زكاة الفطر = ${fmt(totalCash)} جنيه</b> (${fmt(totalKg)} كيلو × ${fmt(price)} جنيه)<br>تخرج قبل صلاة العيد، ويجوز قبلها بيوم أو يومين.`;
+ else h+=`<b>النتيجة:</b> ✅ <b style="font-size:22px">زكاة الفطر = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(totalKg)} × ${fmt(price)} = ${fmt(totalCash)}</span><br>تخرج قبل صلاة العيد، ويجوز قبلها بيوم أو يومين.`;
  h+=`</div>`; document.getElementById('resFitr').innerHTML=h;
 }
 function calcAshum(){
@@ -101,7 +74,7 @@ function calcAshum(){
  if(!haul) h+='لم يمر الحول، انتظر تمام الحول.';
  else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.';
  else if(base<nisab) h+=`<b>الوعاء الزكوي:</b> ${fmt(base)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`;
- else { h+=`<b>الوعاء الزكوي:</b> ${fmt(base)} جنيه<br><b style="font-size:22px">زكاتك = ${fmt(base*0.025)} جنيه</b><br>`; if(type=='tijara') h+='حُسبت على القيمة السوقية للأسهم + الأرباح + الكاش، لأنها للتجارة.'; else h+='حُسبت على الأرباح المدخرة + الكاش، لأنها للاستثمار. لو شركتك شركة تجارية خالصة، الأفضل تحسب على القيمة السوقية وتراجع أهل العلم.'; }
+ else { h+=`<b>الوعاء الزكوي:</b> ${fmt(base)} جنيه<br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(base)} ÷ 40 = ${fmt(base*0.025)}</span> جنيه</b><br>`; if(type=='tijara') h+='حُسبت على القيمة السوقية للأسهم + الأرباح + الكاش، لأنها للتجارة.'; else h+='حُسبت على الأرباح المدخرة + الكاش، لأنها للاستثمار. لو شركتك شركة تجارية خالصة، الأفضل تحسب على القيمة السوقية وتراجع أهل العلم.'; }
  h+='</div>'; document.getElementById('resAshum').innerHTML=h;
 }
 function calcTijara(){
@@ -110,99 +83,10 @@ function calcTijara(){
  if(!haul) h+='لم يمر الحول، انتظر تمام الحول.';
  else if(!gold21) h+='اكتب سعر جرام الذهب عيار 21.';
  else if(net<nisab) h+=`<b>الصافي:</b> ${fmt(net)} جنيه<br><b>النصاب:</b> ${fmt(nisab)} جنيه<br><b>النتيجة:</b> ❌ لم يبلغ النصاب.`;
- else h+=`<b>بضاعة:</b> ${fmt(goods)} + <b>كاش:</b> ${fmt(cash)} + <b>ديون لك:</b> ${fmt(recv)} - <b>ديون عليك:</b> ${fmt(debts)} = <b>الصافي ${fmt(net)} جنيه</b><br><b style="font-size:22px">زكاتك = ${fmt(net*0.025)} جنيه ( ${fmt(net)} ÷ 40 )</b>`;
+ else h+=`<b>بضاعة:</b> ${fmt(goods)} + <b>كاش:</b> ${fmt(cash)} + <b>ديون لك:</b> ${fmt(recv)} - <b>ديون عليك:</b> ${fmt(debts)} = <b>الصافي ${fmt(net)} جنيه</b><br><b style="font-size:22px">زكاتك = <span dir="ltr" style="unicode-bidi:isolate;direction:ltr;display:inline-block">${fmt(net)} ÷ 40 = ${fmt(net*0.025)}</span></b>`;
  h+='</div>'; document.getElementById('resTijara').innerHTML=h;
 }
 </script></div>
 <footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a></footer>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})};</script>
-
-<script>
-// ===== نظام العملات - كل الدول العربية =====
-const CURRENCIES = {
-  EGP:{name:'جنيه مصري', short:'جنيه', gold21:5600, rice:35},
-  SAR:{name:'ريال سعودي', short:'ريال', gold21:350, rice:15},
-  AED:{name:'درهم إماراتي', short:'درهم', gold21:340, rice:14},
-  QAR:{name:'ريال قطري', short:'ريال', gold21:350, rice:16},
-  KWD:{name:'دينار كويتي', short:'دينار', gold21:28, rice:1.2},
-  BHD:{name:'دينار بحريني', short:'دينار', gold21:35, rice:1.5},
-  OMR:{name:'ريال عماني', short:'ريال', gold21:36, rice:1.6},
-  JOD:{name:'دينار أردني', short:'دينار', gold21:66, rice:1.2},
-  MAD:{name:'درهم مغربي', short:'درهم', gold21:850, rice:18},
-  DZD:{name:'دينار جزائري', short:'دينار', gold21:21000, rice:250},
-  TND:{name:'دينار تونسي', short:'دينار', gold21:290, rice:5},
-  LYD:{name:'دينار ليبي', short:'دينار', gold21:450, rice:8},
-  LBP:{name:'ليرة لبنانية', short:'ليرة', gold21:8500000, rice:150000},
-  IQD:{name:'دينار عراقي', short:'دينار', gold21:125000, rice:2500},
-  YER:{name:'ريال يمني', short:'ريال', gold21:23000, rice:1500},
-  SYP:{name:'ليرة سورية', short:'ليرة', gold21:1200000, rice:15000},
-  SDG:{name:'جنيه سوداني', short:'جنيه', gold21:56000, rice:2500},
-  ILS:{name:'شيكل', short:'شيكل', gold21:340, rice:12},
-  MRU:{name:'أوقية موريتانية', short:'أوقية', gold21:3700, rice:120},
-  SOS:{name:'شلن صومالي', short:'شلن', gold21:54000, rice:2500}
-};
-function getCurCode(){ return localStorage.getItem('zakat_currency') || 'EGP'; }
-function getCur(){ return CURRENCIES[getCurCode()] || CURRENCIES.EGP; }
-function getCurName(){ return getCur().name; }
-function getCurShort(){ return getCur().short; }
-function applyCurrency(){
-  let code = getCurCode();
-  let cur = getCur();
-  // 1) تحديث زرار الاختيار
-  let sel = document.getElementById('currencySelect');
-  if(sel) sel.value = code;
-  // 2) تحديث كل الأماكن اللي فيها بالجنيه
-  document.querySelectorAll('.cur-label').forEach(el=>{ el.textContent = 'ب' + cur.name; });
-  document.querySelectorAll('.cur-short').forEach(el=>{ el.textContent = cur.short; });
-  document.querySelectorAll('.cur-name').forEach(el=>{ el.textContent = cur.name; });
-  // 3) تحديث أمثلة سعر الذهب والرز حسب العملة
-  let goldInputs = ['goldPrice','aqarGold21','ashumGold21','tijaraGold21'];
-  goldInputs.forEach(id=>{ let inp=document.getElementById(id); if(inp && !inp.value) inp.placeholder = 'مثال: ' + cur.gold21 + ' ' + cur.name; });
-  let fitrPrice = document.getElementById('fitrPrice'); if(fitrPrice && !fitrPrice.value) fitrPrice.placeholder = 'مثال: ' + cur.rice + ' ' + cur.name;
-  // 4) تحديث النتائج اللي اتحسبت قبل كده - استبدال كلمة جنيه بالعملة الجديدة
-  document.querySelectorAll('[id^="res"]').forEach(div=>{
-    if(div.dataset.orig) div.innerHTML = div.dataset.orig.replaceAll('جنيه', cur.name).replaceAll('بالجنيه', 'ب' + cur.name);
-  });
-  // 5) تحديث نص التنبيه تحت زرار العملة
-  let hint = document.getElementById('curHint'); if(hint) hint.textContent = 'كل الحسابات الآن ب' + cur.name + ' - اكتب أرقامك بنفس العملة.';
-}
-function changeCurrency(code){
-  localStorage.setItem('zakat_currency', code);
-  // حفظ النسخة الأصلية للنتائج قبل الاستبدال لأول مرة
-  document.querySelectorAll('[id^="res"]').forEach(div=>{ if(!div.dataset.orig) div.dataset.orig = div.innerHTML; });
-  applyCurrency();
-  // إعادة حساب تلقائي لو فيه نتيجة معروضة؟ ننبه المستخدم
-  let note = document.getElementById('curChangedNote');
-  if(note){ note.style.display='block'; setTimeout(()=>{ note.style.display='none'; }, 3000); }
-}
-// تغليف دوال الحساب الأصلية عشان النتيجة تطلع بالعملة الجديدة
-function wrapCalc(fnName, resId){
-  let orig = window[fnName];
-  if(!orig || orig._wrapped) return;
-  let wrapped = function(){
-    let r = orig.apply(this, arguments);
-    let div = document.getElementById(resId);
-    if(div){
-      if(!div.dataset.orig) div.dataset.orig = div.innerHTML;
-      // استبدال كلمة جنيه بالعملة المختارة في النتيجة فقط
-      let cur = getCur();
-      div.innerHTML = div.dataset.orig.replaceAll('جنيه', cur.name).replaceAll('بالجنيه', 'ب' + cur.name);
-      // حفظ النسخة المحدثة كأصل للمرة الجاية؟ لا، نرجع للأصل الإنجليزي الأصلي دائماً
-    }
-    return r;
-  };
-  wrapped._wrapped = true;
-  window[fnName] = wrapped;
-}
-document.addEventListener('DOMContentLoaded', ()=>{
-  applyCurrency();
-  ['calcMal','calcZuroo','calcAnam','calcAqar','calcFitr','calcAshum','calcTijara'].forEach((fn,i)=>{
-    let ids=['resMal','resZuroo','resAnam','resAqar','resFitr','resAshum','resTijara'];
-    wrapCalc(fn, ids[i]);
-  });
-  // لو غير العملة، النتائج القديمة تتحدث
-  let sel=document.getElementById('currencySelect');
-  if(sel) sel.addEventListener('change', ()=>changeCurrency(sel.value));
-});
-</script>
 </body></html>
