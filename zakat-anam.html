@@ -14,10 +14,10 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-ra
 .result{margin-top:14px;padding:14px;border-radius:12px;background:#ecfdf5} footer{text-align:center;color:#6b7280;font-size:13px;padding:24px;line-height:1.8}
 .hero{background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;text-align:center} .hero h2{color:#fff}
 </style></head><body>
-<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي و<span class="cur-label">بالجنيه</span></p></div>
-<nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="active">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav>
+<div class="top" style="display:flex;align-items:center;justify-content:center;gap:12px"><img src="icon.png" alt="حاسبة الزكاة" style="width:48px;height:48px;border-radius:50%;border:2px solid #facc15;object-fit:cover"><div style="text-align:right"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي و<span class="cur-label">بالجنيه</span></p></div></div>
+<nav><a href="index.html#currency-bar" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="active">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav>
 <div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;padding:10px 14px;text-align:center;margin:12px 0;font-size:14px">
-  💱 عملتك الحالية: <b class="cur-name" style="color:#065f46">جنيه مصري</b> &nbsp;|&nbsp; <a href="index.html" style="font-weight:800">تغيير من الرئيسية ←</a>
+  💱 عملتك الحالية: <b class="cur-name" style="color:#065f46">جنيه مصري</b> &nbsp;|&nbsp; <a href="index.html#currency-bar" style="font-weight:800">تغيير من الرئيسية ←</a>
   <div style="font-size:12px;color:#666">كل الحسابات هنا هتطلع بنفس العملة اللي اخترتها من الرئيسية.</div>
 </div>
 <div class="wrap"><div class="card"><h2>زكاة الأنعام - الإبل والبقر والغنم</h2><div class="note">3 شروط: تبلغ النصاب، يمر عليها حول، تكون سائمة ترعى أغلب السنة.</div>
@@ -154,5 +154,4 @@ document.addEventListener('DOMContentLoaded', ()=>{
   [['calcMal','resMal'],['calcZuroo','resZuroo'],['calcAnam','resAnam'],['calcAqar','resAqar'],['calcFitr','resFitr'],['calcAshum','resAshum'],['calcTijara','resTijara']].forEach(pair=>wrapCalcForCurrency(pair[0], pair[1]));
 });
 </script>
-</body>
 </body></html>
