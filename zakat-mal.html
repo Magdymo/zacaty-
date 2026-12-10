@@ -16,33 +16,12 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-ra
 </style></head><body>
 <div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي و<span class="cur-label">بالجنيه</span></p></div>
 <nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="active">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav>
-<div style="background:#fff;border:2px solid #065f46;border-radius:14px;padding:12px;text-align:center;margin:12px">
-  <label style="font-weight:800;font-size:16px">💱 اختر عملتك: </label>
-  <select id="currencySelect" onchange="changeCurrency(this.value)" style="width:auto;min-width:220px;display:inline-block;padding:10px 14px;border:2px solid #065f46;border-radius:999px;font-weight:800;font-size:15px;background:#ecfdf5">
-    <option value="EGP">🇪🇬 مصر - جنيه مصري</option>
-    <option value="SAR">🇸🇦 السعودية - ريال سعودي</option>
-    <option value="AED">🇦🇪 الإمارات - درهم إماراتي</option>
-    <option value="QAR">🇶🇦 قطر - ريال قطري</option>
-    <option value="KWD">🇰🇼 الكويت - دينار كويتي</option>
-    <option value="BHD">🇧🇭 البحرين - دينار بحريني</option>
-    <option value="OMR">🇴🇲 عمان - ريال عماني</option>
-    <option value="JOD">🇯🇴 الأردن - دينار أردني</option>
-    <option value="MAD">🇲🇦 المغرب - درهم مغربي</option>
-    <option value="DZD">🇩🇿 الجزائر - دينار جزائري</option>
-    <option value="TND">🇹🇳 تونس - دينار تونسي</option>
-    <option value="LYD">🇱🇾 ليبيا - دينار ليبي</option>
-    <option value="LBP">🇱🇧 لبنان - ليرة لبنانية</option>
-    <option value="IQD">🇮🇶 العراق - دينار عراقي</option>
-    <option value="YER">🇾🇪 اليمن - ريال يمني</option>
-    <option value="SYP">🇸🇾 سوريا - ليرة سورية</option>
-    <option value="SDG">🇸🇩 السودان - جنيه سوداني</option>
-    <option value="ILS">🇵🇸 فلسطين - شيكل</option>
-    <option value="MRU">🇲🇷 موريتانيا - أوقية</option>
-    <option value="SOS">🇸🇴 الصومال - شلن صومالي</option>
-  </select>
-  <div id="curHint" style="font-size:13px;color:#065f46;margin-top:6px">كل الحسابات الآن بالجنيه المصري - اكتب أرقامك بنفس العملة.</div>
-  <div id="curChangedNote" style="display:none;background:#fef3c7;padding:6px 10px;border-radius:999px;font-size:13px;margin-top:6px">✅ تم تغيير العملة - اضغط احسب تاني عشان تطلع النتيجة بالعملة الجديدة.</div>
+<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;padding:10px 14px;text-align:center;margin:12px 0;font-size:14px">
+  💱 عملتك الحالية: <b class="cur-name" style="color:#065f46">جنيه مصري</b> &nbsp;|&nbsp; <a href="index.html" style="font-weight:800">تغيير من الرئيسية ←</a>
+  <div style="font-size:12px;color:#666">كل الحسابات هنا هتطلع بنفس العملة اللي اخترتها من الرئيسية.</div>
 </div>
+
+
 <div class="wrap"><div class="card"><h2>زكاة المال والذهب والفضة - 2.5%</h2><div class="note">اجمع كل ما تملك واطرح الديون. لو بلغ النصاب ومر حول هجري، الزكاة = الصافي ÷ 40 (اقسم المبلغ على 40). النصاب 85 جرام ذهب عيار 21 أو 595 جرام فضة.</div>
 <label>💵 كاش في البيت + البنك + المحفظة (<span class="cur-label"><span class="cur-label">بالجنيه</span></span>)</label><input id="cash" type="number" placeholder="مثال: 150000">
 <label>🟡 ذهب عيار 24 (بالجرام) - تحويل: جرام 21 = جرام 24 × 0.875 ، جرام 18 = جرام 24 × 0.75</label><input id="gold24" type="number" placeholder="مثال: 50">
@@ -130,8 +109,10 @@ function calcTijara(){
 <footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a></footer>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})};</script>
 
+
+
 <script>
-// ===== زر تغيير العملة - 20 دولة عربية =====
+// ===== العملة الرئيسية - من الصفحة الرئيسية =====
 const CURRENCIES = {
   EGP:{name:'جنيه مصري', short:'جنيه', gold21:5600, rice:35},
   SAR:{name:'ريال سعودي', short:'ريال', gold21:350, rice:15},
@@ -157,43 +138,40 @@ const CURRENCIES = {
 function getCurCode(){ return localStorage.getItem('zakat_currency') || 'EGP'; }
 function getCur(){ return CURRENCIES[getCurCode()] || CURRENCIES.EGP; }
 function getCurName(){ return getCur().name; }
-function applyCurrency(){
+</script>
+
+<script>
+// ===== قراءة العملة من الرئيسية - لا يوجد زرار هنا =====
+function applyCurrencyCalc(){
   let cur = getCur();
-  let sel = document.getElementById('currencySelect');
-  if(sel) sel.value = getCurCode();
   document.querySelectorAll('.cur-label').forEach(el=>{ el.textContent = 'ب' + cur.name; });
-  document.querySelectorAll('.cur-short').forEach(el=>{ el.textContent = cur.short; });
   document.querySelectorAll('.cur-name').forEach(el=>{ el.textContent = cur.name; });
-  let hint = document.getElementById('curHint'); if(hint) hint.textContent = 'كل الحسابات الآن ب' + cur.name + ' - اكتب أرقامك بنفس العملة.';
-  // تحديث سعر الذهب المثال حسب العملة
-  let gp = document.getElementById('goldPrice'); if(gp && !gp.value) gp.placeholder = 'مثال: ' + cur.gold21;
+  document.querySelectorAll('.cur-short').forEach(el=>{ el.textContent = cur.short; });
+  // تحديث أمثلة سعر الذهب حسب العملة
+  let goldInputs = ['goldPrice','aqarGold21','ashumGold21','tijaraGold21'];
+  goldInputs.forEach(id=>{ let inp=document.getElementById(id); if(inp && !inp.value) inp.placeholder = 'مثال: ' + cur.gold21 + ' ' + cur.name; });
+  let fitrPrice = document.getElementById('fitrPrice'); if(fitrPrice && !fitrPrice.value) fitrPrice.placeholder = 'مثال: ' + cur.rice + ' ' + cur.name;
 }
-function changeCurrency(code){
-  localStorage.setItem('zakat_currency', code);
-  applyCurrency();
-  let note = document.getElementById('curChangedNote');
-  if(note){ note.style.display='block'; setTimeout(()=>{ note.style.display='none'; }, 3000); }
+function wrapCalcForCurrency(fnName, resId){
+  let orig = window[fnName];
+  if(!orig || orig._wrapped) return;
+  let wrapped = function(){
+    let r = orig.apply(this, arguments);
+    let div = document.getElementById(resId);
+    if(div){
+      let cur = getCur();
+      // استبدال جنيه بالعملة الجديدة في النتيجة فقط، والمعادلة LTR تفضل سليمة
+      div.innerHTML = div.innerHTML.replaceAll('جنيه', cur.name).replaceAll('بالجنيه', 'ب' + cur.name);
+    }
+    return r;
+  };
+  wrapped._wrapped = true;
+  window[fnName] = wrapped;
 }
-// تغليف calcMal عشان النتيجة تطلع بالعملة الجديدة
 document.addEventListener('DOMContentLoaded', ()=>{
-  applyCurrency();
-  let orig = window.calcMal;
-  if(orig && !orig._wrapped){
-    let wrapped = function(){
-      let r = orig.apply(this, arguments);
-      let div = document.getElementById('resMal');
-      if(div){
-        let cur = getCur();
-        // استبدال كلمة جنيه بالعملة الجديدة في النتيجة فقط، والمعادلة تفضل LTR
-        div.innerHTML = div.innerHTML.replaceAll('جنيه', cur.name).replaceAll('بالجنيه', 'ب' + cur.name);
-      }
-      return r;
-    };
-    wrapped._wrapped = true;
-    window.calcMal = wrapped;
-  }
-  let sel=document.getElementById('currencySelect');
-  if(sel) sel.addEventListener('change', ()=>changeCurrency(sel.value));
+  applyCurrencyCalc();
+  [['calcMal','resMal'],['calcZuroo','resZuroo'],['calcAnam','resAnam'],['calcAqar','resAqar'],['calcFitr','resFitr'],['calcAshum','resAshum'],['calcTijara','resTijara']].forEach(pair=>wrapCalcForCurrency(pair[0], pair[1]));
 });
 </script>
+</body>
 </body></html>
