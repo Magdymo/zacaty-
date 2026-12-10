@@ -8,9 +8,9 @@
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#f6f7f4;color:#1f2937;line-height:1.9}
 a{color:#065f46;text-decoration:none} .top{background:#065f46;color:#fff;padding:16px;text-align:center} .top h1{margin:0;font-size:24px} .top p{margin:6px 0 0;opacity:.92;font-size:14px}
-nav{background:#fff;border-bottom:1px solid #e5e7eb;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;position:sticky;top:0;z-index:10} nav a{background:#ecfdf5;padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px} nav a:hover,nav a.active{background:#065f46;color:#fff}
+nav{background:#fff;border-bottom:1px solid #e5e7eb;display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:8px;padding:10px 12px;scrollbar-width:none;-ms-overflow-style:none;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;cursor:grab} nav::-webkit-scrollbar{display:none} nav a{flex:0 0 auto;white-space:nowrap;scroll-snap-align:start} nav:active{cursor:grabbing} .nav-hint{text-align:center;font-size:12px;color:#6b7280;padding:2px 0 6px;background:#fff} .nav-wrap{position:relative} .nav-wrap::after{content:'';position:absolute;left:0;top:0;bottom:18px;width:28px;background:linear-gradient(to left,transparent,#fff);pointer-events:none} nav a{background:#ecfdf5;padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px} nav a:hover,nav a.active{background:#065f46;color:#fff}
 .wrap{max-width:980px;margin:0 auto;padding:16px 12px 60px} .card{background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 4px 18px rgba(0,0,0,.04)} h2{color:#065f46;margin:6px 0 12px;font-size:22px} h3{color:#0f766e}
-.currency-bar{background:#fff;border-bottom:2px solid #065f46;padding:14px;text-align:center;scroll-margin-top:80px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.currency-bar{background:#fff;border-bottom:2px solid #065f46;padding:12px;text-align:center;position:sticky;top:0;z-index:30;box-shadow:0 2px 10px rgba(0,0,0,.08);scroll-margin-top:10px}
 .currency-bar select{width:auto;min-width:230px;display:inline-block;padding:10px 14px;border:2px solid #065f46;border-radius:999px;font-weight:800;font-size:15px;background:#ecfdf5}
 .hero{background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;text-align:center;padding:28px 20px} .hero h2{color:#fff;font-size:26px;margin:0} .hero p{opacity:.95}
 .hero-btn{display:inline-block;background:#facc15;color:#111;padding:12px 22px;border-radius:999px;font-weight:900;margin:8px 4px} .hero-btn2{display:inline-block;background:#fff;color:#065f46;padding:12px 22px;border-radius:999px;font-weight:900;margin:8px 4px}
@@ -22,8 +22,8 @@ table{width:100%;border-collapse:collapse;margin:10px 0} th,td{border:1px solid 
 .step{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:14px;text-align:center} .step b{font-size:28px}
 footer{text-align:center;color:#6b7280;font-size:13px;padding:24px;line-height:1.8}
 </style></head><body>
-<div class="top" style="display:flex;align-items:center;justify-content:center;gap:12px"><img src="icon.png" alt="حاسبة الزكاة" style="width:56px;height:56px;border-radius:50%;border:2px solid #facc15;object-fit:cover"><div style="text-align:right"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>احسب زكاتك في دقيقة - بكل العملات العربية - بدون تسجيل</p></div></div>
-<nav><a href="index.html" class="active">🏠 الرئيسية</a><a href="zakat-mal.html">💰 المال والذهب</a><a href="zakat-zuroo.html">🌾 الزروع</a><a href="zakat-anam.html">🐪 المواشي</a><a href="zakat-aqarat.html">🏠 العقارات</a><a href="zakat-fitr.html">🌙 زكاة الفطر</a><a href="zakat-ashum.html">📈 الأسهم</a><a href="zakat-tijara.html">🛒 التجارة</a><a href="masaref-zakat.html">🤲 مصارف الزكاة</a></nav>
+<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>احسب زكاتك في دقيقة - بكل العملات العربية - بدون تسجيل</p></div>
+<div class="nav-wrap"><nav><a href="index.html" class="active">🏠 الرئيسية</a><a href="zakat-mal.html">💰 المال والذهب</a><a href="zakat-zuroo.html">🌾 الزروع</a><a href="zakat-anam.html">🐪 المواشي</a><a href="zakat-aqarat.html">🏠 العقارات</a><a href="zakat-fitr.html">🌙 زكاة الفطر</a><a href="zakat-ashum.html">📈 الأسهم</a><a href="zakat-tijara.html">🛒 التجارة</a><a href="masaref-zakat.html">🤲 مصارف الزكاة</a></nav><div class="nav-hint">اسحب يمين وشمال لعرض كل الحاسبات ←</div></div>
 
 <div id="currency-bar" class="currency-bar">
   <label style="font-weight:800;font-size:16px">💱 اختر عملتك من هنا - وهتتطبق على كل الحاسبات: </label>
@@ -104,7 +104,7 @@ footer{text-align:center;color:#6b7280;font-size:13px;padding:24px;line-height:1
 
 
 <script>
-// ===== العملة الرئيسية - إصلاح: كان ناقص الكود كله =====
+// ===== العملة الرئيسية - دايماً ظاهرة ومحفوظة =====
 const CURRENCIES = {
   EGP:{name:'جنيه مصري', short:'جنيه', gold21:5600, rice:35},
   SAR:{name:'ريال سعودي', short:'ريال', gold21:350, rice:15},
@@ -136,10 +136,6 @@ function applyCurrencyHome(){
   let hint = document.getElementById('curHint');
   if(hint) hint.textContent = 'كل الحسابات الآن ب' + cur.name + ' - اختر عملتك مرة واحدة، وكل الحاسبات هتشتغل بيها.';
   document.querySelectorAll('.gold-price').forEach(el=>{ el.style.background = el.dataset.cur===getCurCode() ? '#fef3c7' : 'transparent'; el.style.fontWeight = el.dataset.cur===getCurCode() ? '900' : '400'; });
-  // لو الرابط فيه #currency-bar، انزل ليه
-  if(location.hash === '#currency-bar'){
-    setTimeout(()=>{ let b=document.getElementById('currency-bar'); if(b) b.scrollIntoView({behavior:'smooth', block:'center'}); }, 300);
-  }
 }
 function changeCurrency(code){
   localStorage.setItem('zakat_currency', code);
@@ -148,12 +144,27 @@ function changeCurrency(code){
   if(note){ note.style.display='block'; note.textContent = '✅ تم حفظ ' + getCur().name + ' - كل الحاسبات الآن بنفس العملة.'; setTimeout(()=>{ note.style.display='none'; }, 4000); }
 }
 document.addEventListener('DOMContentLoaded', applyCurrencyHome);
-// لو رجعت من صفحة حاسبة بالرابط #currency-bar، اظهر الشريط
 window.addEventListener('load', ()=>{
   if(location.hash === '#currency-bar'){
     let b=document.getElementById('currency-bar');
     if(b) b.scrollIntoView({behavior:'smooth', block:'center'});
   }
 });
+</script>
+
+<script>
+// سحب الشريط بالماوس على الكمبيوتر - على الموبايل يشتغل باللمس لوحده
+(function(){
+  let nav = document.querySelector('nav');
+  if(!nav) return;
+  let down=false, startX=0, startScroll=0;
+  nav.addEventListener('mousedown', e=>{ down=true; startX=e.clientX; startScroll=nav.scrollLeft; });
+  window.addEventListener('mousemove', e=>{ if(!down) return; nav.scrollLeft = startScroll - (e.clientX - startX); });
+  window.addEventListener('mouseup', ()=>{ down=false; });
+  nav.addEventListener('click', e=>{
+    // لو كان بيسحب، امنع فتح الرابط بالغلط
+    if(Math.abs(nav.scrollLeft - startScroll) > 6){ e.preventDefault(); e.stopPropagation(); }
+  }, true);
+})();
 </script>
 </body></html>
