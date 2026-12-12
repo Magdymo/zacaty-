@@ -6,7 +6,7 @@
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#f6f7f4;color:#1f2937;line-height:1.9}
 a{color:#065f46} .top{background:#065f46;color:#fff;padding:16px;text-align:center} .top h1{margin:0;font-size:23px} .top p{margin:6px 0 0;opacity:.92;font-size:14px}
-nav{background:#fff;border-bottom:1px solid #e5e7eb;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;position:sticky;top:0;z-index:10} nav a{text-decoration:none;background:#ecfdf5;padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px} nav a:hover,nav a.active{background:#065f46;color:#fff}
+nav{background:#fff;border-bottom:1px solid #e5e7eb;display:flex;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:8px;padding:10px 12px;scrollbar-width:none;-ms-overflow-style:none;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;cursor:grab} nav::-webkit-scrollbar{display:none} nav a{flex:0 0 auto;white-space:nowrap;scroll-snap-align:start} nav:active{cursor:grabbing} .nav-hint{text-align:center;font-size:12px;color:#6b7280;padding:2px 0 6px;background:#fff} .nav-wrap{position:relative} .nav-wrap::after{content:'';position:absolute;left:0;top:0;bottom:18px;width:28px;background:linear-gradient(to left,transparent,#fff);pointer-events:none} nav a{text-decoration:none;background:#ecfdf5;padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px} nav a:hover,nav a.active{background:#065f46;color:#fff}
 .wrap{max-width:980px;margin:0 auto;padding:16px 12px 60px} .card{background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 4px 18px rgba(0,0,0,.04)} h2{color:#065f46;margin:6px 0 12px} h3{color:#0f766e} table{width:100%;border-collapse:collapse;margin:10px 0} th,td{border:1px solid #e5e7eb;padding:9px;text-align:right;font-size:14px} th{background:#ecfdf5}
 .note{background:#fffbeb;border:1px solid #fde68a;padding:12px;border-radius:12px} .note2{background:#ecfdf5;border:1px solid #a7f3d0;padding:12px;border-radius:12px}
 input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-radius:10px;margin:6px 0;font-size:16px;font-family:inherit} label{font-weight:700;font-size:14px} .btn{width:100%;background:#065f46;color:#fff;border:0;padding:14px;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer} .btn2{background:#b45309} .btn3{background:#7c3aed} .btn4{background:#0e7490} .btn5{background:#be123c} .btn6{background:#1d4ed8} .btn7{background:#047857}
@@ -16,9 +16,33 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-ra
 </style></head><body>
 <div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي و<span class="cur-label">بالجنيه</span></p></div>
 <nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="active">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="">🤲 مصارف الزكاة</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav>
-<div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;padding:10px 14px;text-align:center;margin:12px 0;font-size:14px">
-  💱 عملتك الحالية: <b class="cur-name" style="color:#065f46">جنيه مصري</b> &nbsp;|&nbsp; <a href="index.html" style="font-weight:800">تغيير من الرئيسية ←</a>
-  <div style="font-size:12px;color:#666">كل الحسابات هنا هتطلع بنفس العملة اللي اخترتها من الرئيسية.</div>
+<div id="calc-currency-bar" style="background:#fff;border:2px solid #065f46;border-radius:14px;padding:12px;text-align:center;margin:12px 0">
+  <div style="font-weight:800;font-size:16px">💱 عملتك الحالية: <b class="cur-name" style="color:#065f46">جنيه مصري</b></div>
+  <label style="display:block;font-weight:700;font-size:14px;margin-top:8px">غيّر عملتك من هنا مباشرة - من غير ما ترجع للرئيسية:</label>
+  <select id="currencySelectCalc" onchange="changeCurrencyCalc(this.value)" style="width:auto;min-width:230px;display:inline-block;padding:10px 14px;border:2px solid #065f46;border-radius:999px;font-weight:800;font-size:15px;background:#ecfdf5;margin-top:6px">
+    <option value="EGP">🇪🇬 مصر - جنيه مصري</option>
+    <option value="SAR">🇸🇦 السعودية - ريال سعودي</option>
+    <option value="AED">🇦🇪 الإمارات - درهم إماراتي</option>
+    <option value="QAR">🇶🇦 قطر - ريال قطري</option>
+    <option value="KWD">🇰🇼 الكويت - دينار كويتي</option>
+    <option value="BHD">🇧🇭 البحرين - دينار بحريني</option>
+    <option value="OMR">🇴🇲 عمان - ريال عماني</option>
+    <option value="JOD">🇯🇴 الأردن - دينار أردني</option>
+    <option value="MAD">🇲🇦 المغرب - درهم مغربي</option>
+    <option value="DZD">🇩🇿 الجزائر - دينار جزائري</option>
+    <option value="TND">🇹🇳 تونس - دينار تونسي</option>
+    <option value="LYD">🇱🇾 ليبيا - دينار ليبي</option>
+    <option value="LBP">🇱🇧 لبنان - ليرة لبنانية</option>
+    <option value="IQD">🇮🇶 العراق - دينار عراقي</option>
+    <option value="YER">🇾🇪 اليمن - ريال يمني</option>
+    <option value="SYP">🇸🇾 سوريا - ليرة سورية</option>
+    <option value="SDG">🇸🇩 السودان - جنيه سوداني</option>
+    <option value="ILS">🇵🇸 فلسطين - شيكل</option>
+    <option value="MRU">🇲🇷 موريتانيا - أوقية</option>
+    <option value="SOS">🇸🇴 الصومال - شلن صومالي</option>
+  </select>
+  <div id="curSavedCalc" style="display:none;background:#fef3c7;padding:6px 10px;border-radius:999px;font-size:13px;margin-top:8px">✅ تم حفظ عملتك</div>
+  <div style="font-size:12px;color:#666;margin-top:6px">كل الحسابات هنا هتطلع بنفس العملة اللي هتختارها. أو <a href="index.html#currency-bar" onclick="try{sessionStorage.setItem('zakat_goto_currency','1')}catch(e){}" style="font-weight:800">غيّر من الرئيسية ←</a></div>
 </div>
 
 
@@ -149,8 +173,16 @@ function getCurName(){ return getCur().name; }
 
 <script>
 // ===== قراءة العملة من الرئيسية - لا يوجد زرار هنا =====
+function changeCurrencyCalc(code){
+  try{ localStorage.setItem('zakat_currency', code); }catch(e){}
+  applyCurrencyCalc();
+  let sel=document.getElementById('currencySelectCalc'); if(sel) sel.value=getCurCode();
+  let note=document.getElementById('curSavedCalc');
+  if(note){ note.style.display='block'; note.textContent='✅ تم حفظ '+getCur().name+' - كل الحاسبات الآن بنفس العملة.'; setTimeout(()=>{ note.style.display='none'; }, 4000); }
+}
 function applyCurrencyCalc(){
   let cur = getCur();
+  let selCalc=document.getElementById('currencySelectCalc'); if(selCalc) selCalc.value=getCurCode();
   document.querySelectorAll('.cur-label').forEach(el=>{ el.textContent = 'ب' + cur.name; });
   document.querySelectorAll('.cur-name').forEach(el=>{ el.textContent = cur.name; });
   document.querySelectorAll('.cur-short').forEach(el=>{ el.textContent = cur.short; });
@@ -180,5 +212,14 @@ document.addEventListener('DOMContentLoaded', ()=>{
   [['calcMal','resMal'],['calcZuroo','resZuroo'],['calcAnam','resAnam'],['calcAqar','resAqar'],['calcFitr','resFitr'],['calcAshum','resAshum'],['calcTijara','resTijara']].forEach(pair=>wrapCalcForCurrency(pair[0], pair[1]));
 });
 </script>
-</body>
+<script>
+// سحب الشريط بالماوس على الكمبيوتر - على الموبايل يشتغل باللمس لوحده
+(function(){
+  let nav=document.querySelector('nav'); if(!nav) return;
+  let down=false, sx=0, ss=0;
+  nav.addEventListener('mousedown', e=>{ down=true; sx=e.clientX; ss=nav.scrollLeft; });
+  window.addEventListener('mousemove', e=>{ if(!down) return; nav.scrollLeft=ss-(e.clientX-sx); });
+  window.addEventListener('mouseup', ()=>{ down=false; });
+})();
+</script></body>
 </body></html>
