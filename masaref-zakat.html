@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>مصارف الزكاة الثمانية - لمن تعطي زكاتك؟</title><meta name="description" content="الفقراء والمساكين والعاملون عليها والمؤلفة قلوبهم وفي الرقاب والغارمون وفي سبيل الله وابن السبيل."><meta name="robots" content="index,follow">
+<title>مصارف الزكاة الثمانية - لمن تعطي زكاتك؟</title><meta name="description" content="الفقراء والمساكين والعاملون عليها والمؤلفة قلوبهم وفي الرقاب والغارمون وفي سبيل الله وابن السبيل."><meta name="robots" content="index,follow"><link rel="canonical" href="https://magdymo.github.io/zacaty-/masaref-zakat.html"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="حاسبة الزكاة - احسبها صح"><meta property="og:title" content="مصارف الزكاة الثمانية - لمن تعطي زكاتك؟"><meta property="og:description" content="الفقراء والمساكين والعاملون عليها والمؤلفة قلوبهم وفي الرقاب والغارمون وفي سبيل الله وابن السبيل."><meta property="og:url" content="https://magdymo.github.io/zacaty-/masaref-zakat.html"><meta property="og:image" content="https://magdymo.github.io/zacaty-/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><meta name="theme-color" content="#064e3b">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -20,20 +20,92 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-ra
 .hero{background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;text-align:center} .hero h2{color:#fff}
 </style><style id="theme">
 body{background:#064e3b!important;color:#0f2e24}
-.top{background:none!important;color:#fff;text-align:center;padding:22px 14px 6px}.top h1{color:#facc15!important;font-size:24px;margin:0}.top p{display:none}
-.nav-wrap{background:none!important}.nav-hint{display:none!important}
-nav{display:flex!important;flex-wrap:wrap!important;overflow:visible!important;gap:6px;justify-content:center;background:none!important;padding:10px 12px!important}
-nav a{background:#fff!important;color:#064e3b!important;border-radius:999px!important;padding:3px 11px!important;font-size:14px}
+.top{background:none!important;color:#fff;text-align:center;padding:12px 12px 2px}
+.top h1{color:#facc15!important;font-size:clamp(17px,5.6vw,24px);margin:0;white-space:nowrap;line-height:1.5}
+.top p,.nav-hint{display:none!important}
+.top .brand{color:#facc15;font-size:clamp(17px,5.6vw,24px);font-weight:700;white-space:nowrap;line-height:1.5;margin:0}
+.card h1.pt{font-size:22px;color:#065f46;margin:2px 0 10px;line-height:1.6}
+.rd{background:#ecfdf5;border-radius:14px;padding:10px 14px;margin-top:12px;font-size:15px}
+.nav-wrap{background:none!important}
+nav{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden;gap:6px;justify-content:flex-start!important;background:none!important;padding:6px 12px!important;position:static!important;border:0;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;cursor:grab}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;white-space:nowrap;scroll-snap-align:center;background:#fff!important;color:#064e3b!important;border-radius:999px!important;padding:5px 13px!important;font-size:14px;line-height:1.6}
+nav a:first-child{margin-inline-start:auto}nav a:last-child{margin-inline-end:auto}
 nav a.active{background:#facc15!important;color:#064e3b!important;font-weight:700}
-.wrap{max-width:760px;margin:0 auto}
-.card{border-radius:24px!important;background:#fff}
-footer{color:#d1fae5!important;text-align:center;padding:18px}footer a{color:#facc15!important}
+.wrap{max-width:760px;margin:0 auto;padding:6px 12px 70px!important}
+.card{border-radius:22px!important;background:#fff;padding:16px!important;margin:10px 0!important}
+.card h2{font-size:20px;margin:2px 0 8px}
+.note{font-size:14px;line-height:1.7;padding:10px!important}
+.curbar{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;border-radius:999px;padding:5px 14px;margin:4px 0 6px;font-size:15px;font-weight:700;color:#064e3b}
+.cbtn{position:relative;overflow:hidden;background:#ecfdf5;border:1.5px solid #065f46;color:#065f46;border-radius:999px;padding:1px 14px;font-size:14px;font-weight:800;cursor:pointer}
+.cbtn select{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;padding:0;border:0;cursor:pointer;font-size:16px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.g3 small{display:block;font-weight:700;color:#065f46;font-size:13px}
+.opt{font-weight:400;color:#6b7280;font-size:12px}
+.rbox{margin-top:14px;border:2px solid #065f46;border-radius:16px;overflow:hidden;background:#f0fdf4;scroll-margin-bottom:70px}
+.rst{padding:10px 12px;font-weight:800;text-align:center;font-size:16px;line-height:1.6}
+.rst.ok{background:#065f46;color:#fff}.rst.no{background:#fef3c7;color:#92400e}.rst.wait{background:#e0f2fe;color:#075985}
+.rrow{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;border-bottom:1px solid #d1fae5;font-size:15px}
+.rbig{text-align:center;padding:12px;background:#fff}
+.rbig small{display:block;color:#475569;font-size:14px}
+.rbig strong{display:block;font-size:30px;color:#065f46;line-height:1.5;font-weight:900}
+.rform{text-align:center;padding:6px 12px;background:#fff;font-weight:800;font-size:17px;border-top:1px dashed #065f46;unicode-bidi:isolate}
+.rnote{padding:8px 12px;background:#fff;font-size:13px;color:#475569;line-height:1.7}
+.ract{display:flex;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid #d1fae5}
+.rbtn{flex:1;border:0;border-radius:12px;padding:11px 6px;color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.rc{background:#065f46}.rw{background:#16a34a}
+footer{color:#d1fae5!important;text-align:center;padding:18px 12px 24px!important;line-height:2}
+footer a{color:#facc15!important;margin:0 6px;display:inline-block}
 </style></head><body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3XSZ8RL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<div class="top"><h1>🕌 حاسبة الزكاة | احسبها صح</h1><p>زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة - بالعربي وبالجنيه</p></div>
-<nav><a href="index.html" class="">🏠 الرئيسية</a><a href="zakat-mal.html" class="">💰 المال والذهب</a><a href="zakat-zuroo.html" class="">🌾 الزروع</a><a href="zakat-anam.html" class="">🐪 المواشي</a><a href="zakat-aqarat.html" class="">🏠 العقارات</a><a href="zakat-fitr.html" class="">🌙 زكاة الفطر</a><a href="zakat-ashum.html" class="">📈 الأسهم</a><a href="zakat-tijara.html" class="">🛒 عروض التجارة</a><a href="masaref-zakat.html" class="active">🤲 مصارف الزكاة</a><a href="guide-nisab-hawl.html">📚 مقال: النصاب والحول</a><a href="about.html" class="">من نحن</a><a href="privacy.html" class="">سياسة الخصوصية</a><a href="contact.html" class="">اتصل بنا</a></nav><div class="wrap"><div class='card'><h2>مصارف الزكاة الثمانية</h2><p>قال الله تعالى: (إنما الصدقات للفقراء والمساكين والعاملين عليها والمؤلفة قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل فريضة من الله).</p><ol><li><b>الفقراء:</b> من لا يجد ما يكفيه لنصف حاجته.</li><li><b>المساكين:</b> من يجد بعض حاجته لكن لا تكفيه.</li><li><b>العاملون عليها:</b> من يجمعها ويوزعها.</li><li><b>المؤلفة قلوبهم:</b> من يُرجى إسلامه أو تثبيته.</li><li><b>في الرقاب:</b> تحرير العبيد وفك الأسرى قديماً.</li><li><b>الغارمون:</b> المديونون الذين لا يستطيعون السداد.</li><li><b>في سبيل الله:</b> الجهاد وطلب العلم والدعوة.</li><li><b>ابن السبيل:</b> المسافر المنقطع ولو كان غنياً في بلده.</li></ol><p><b>لا يجوز:</b> أن تعطي زكاتك لأصولك (أبوك وأمك) ولا فروعك (أولادك) ولا زوجتك، لأن نفقتهم واجبة عليك.</p></div></div>
-<footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a></footer>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})};</script>
-<script>var _nav=document.querySelector('nav');if(_nav){var _d=false,_sx=0,_ss=0;_nav.addEventListener('mousedown',function(e){_d=true;_sx=e.clientX;_ss=_nav.scrollLeft;});window.addEventListener('mousemove',function(e){if(!_d)return;_nav.scrollLeft=_ss-(e.clientX-_sx);});window.addEventListener('mouseup',function(){_d=false;});}</script><div id="ck" style="display:none;position:fixed;inset:auto 10px 10px 10px;z-index:99;background:#fff;color:#0f2e24;border:2px solid #065f46;border-radius:18px;padding:12px;font-size:15px;line-height:1.7;box-shadow:0 8px 24px rgba(0,0,0,.35);max-width:560px;margin:auto">نستخدم ملفات تعريف الارتباط (Cookies) لتحليل الزيارات وعرض الإعلانات. الحسابات تتم على جهازك ولا تُرسل لنا. <a href="privacy.html" style="color:#065f46;font-weight:700">اعرف أكثر</a> <button onclick="try{localStorage.setItem('ck','1')}catch(e){};this.parentNode.style.display='none'" style="background:#065f46;color:#fff;border:0;border-radius:999px;padding:6px 18px;font:inherit;margin-inline-start:8px">موافق</button></div>
-<script>try{if(!localStorage.getItem('ck'))document.getElementById('ck').style.display='block'}catch(e){}</script>
+<div class="top"><div class="brand">🕌 حاسبة الزكاة | احسبها صح</div></div>
+<nav aria-label="الحاسبات"><a href="index.html">🏡 الرئيسية</a><a href="zakat-mal.html">💰 المال والذهب</a><a href="zakat-tijara.html">🛒 عروض التجارة</a><a href="zakat-zuroo.html">🌾 الزروع والثمار</a><a href="zakat-anam.html">🐪 الأنعام</a><a href="zakat-aqarat.html">🏠 العقارات</a><a href="zakat-ashum.html">📈 الأسهم</a><a href="zakat-fitr.html">🌙 زكاة الفطر</a><a href="masaref-zakat.html" class="active">🤲 مصارف الزكاة</a></nav>
+<div class="wrap"><div class="card"><h1 class="pt">مصارف الزكاة الثمانية: لمن تُعطى زكاتك؟</h1>
+<p>حدّد الله تعالى من تُصرف إليهم الزكاة في كتابه، فقال في سورة التوبة (الآية 60): ﴿إنما الصدقات للفقراء والمساكين والعاملين عليها والمؤلفة قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل فريضة من الله﴾. فلا تُصرف الزكاة لبناء مسجد أو تكفين ميت أو غير ذلك مما ليس من هذه الأصناف عند جمهور العلماء.</p>
+<h2>الأصناف الثمانية بالتفصيل</h2>
+<ol>
+<li><b>الفقراء:</b> من لا يملكون ما يكفي حاجاتهم الأساسية من مأكل وملبس ومسكن. وعند جمهور الفقهاء الفقير أشد حاجة من المسكين.</li>
+<li><b>المساكين:</b> من عندهم دخل أو مال لكنه لا يكفي حاجاتهم كاملة، كعامل راتبه لا يغطي نفقات أسرته.</li>
+<li><b>العاملون عليها:</b> من يعيّنهم ولي الأمر أو الجهة المنظمة لجمع الزكاة وتوزيعها، ويأخذون أجرهم منها ولو كانوا أغنياء.</li>
+<li><b>المؤلفة قلوبهم:</b> من يُراد تأليف قلوبهم للإسلام أو تثبيتهم عليه أو كفّ شرهم. وللعلماء تفصيل في بقاء هذا الصنف في زماننا.</li>
+<li><b>في الرقاب:</b> تحرير الأرقاء وفك الأسرى، وألحق به بعض العلماء المعاصرين فك من وقع في أسر ظالم.</li>
+<li><b>الغارمون:</b> من عليهم ديون لا يقدرون على سدادها، بشرط ألا يكون الدين في معصية. ويشمل من تحمّل مالاً لإصلاح ذات البين.</li>
+<li><b>في سبيل الله:</b> الجهاد في سبيل الله عند جمهور العلماء. ويرى بعض العلماء المعاصرين توسيعه إلى طلب العلم والدعوة، ولهذا الخلاف يُنصح بسؤال دار الإفتاء في بلدك.</li>
+<li><b>ابن السبيل:</b> المسافر المنقطع عن ماله، فيُعطى ما يوصله إلى بلده ولو كان غنياً في بلده.</li>
+</ol>
+<h2>لمن لا يجوز دفع الزكاة؟</h2>
+<p><b>أصولك وفروعك:</b> الوالدان والأجداد، والأولاد والأحفاد، لأن نفقتهم واجبة عليك أصلاً. <b>زوجتك:</b> لأن نفقتها واجبة عليك. <b>آل بيت النبي صلى الله عليه وسلم:</b> لا تحل لهم الصدقة الواجبة. أما الإخوة والأعمام والأخوال وسائر الأقارب الفقراء فيجوز إعطاؤهم، وهم أولى من الغرباء لأن لك أجرين: أجر الصدقة وأجر صلة الرحم.</p>
+<h2>أسئلة شائعة</h2>
+<p><b>هل يجوز أن أعطي زكاتي لصنف واحد فقط؟</b><br>نعم، عند جمهور العلماء يجوز صرف الزكاة لصنف واحد من الأصناف الثمانية، فلا يلزم توزيعها عليهم جميعاً. والغالب أن تُعطى للفقراء والمساكين لشدة حاجتهم.</p>
+<p><b>هل أعطيها بنفسي أم عبر جهة؟</b><br>يجوز الأمران. إن كنت تعرف مستحقين موثوقين فأعطهم مباشرة، وإن لم تعرف فالجمعيات الموثوقة والمعروفة في بلدك تتحقق من المستحقين وتوصلها لهم. تأكد من سمعة الجهة قبل الدفع.</p>
+<p><b>كم أعطي الفقير الواحد؟</b><br>لا حد ثابت. يُستحب أن تُعطيه ما يسدّ حاجته مدة معقولة، ويجوز تقسيم زكاتك على عدد من المستحقين أو إعطاؤها كلها لواحد.</p>
+<p><b>هل أشترط أن يعلم الفقير أنها زكاة؟</b><br>لا يلزم أن تخبره، لكن لا بد أن تنوي أنها زكاة عند دفعها، حتى لا تُحسب صدقة تطوع. والنية محلها القلب.</p>
+<p>للتعرف على مقدار زكاتك أولاً، جرّب <a href="zakat-mal.html">حاسبة زكاة المال والذهب</a>. والحاسبة استرشادية، وللحالات الخاصة راجع دار الإفتاء أو أهل العلم.</p></div></div>
+
+<footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a> | <a href="articles.html">مقالات</a></footer>
+<div id="ck" role="dialog" aria-label="الكوكيز" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#0f2e24;border-top:2px solid #065f46;padding:7px 12px calc(7px + env(safe-area-inset-bottom));font-size:13px;line-height:1.5;box-shadow:0 -4px 14px rgba(0,0,0,.25)"><div style="max-width:760px;margin:auto;display:flex;align-items:center;gap:10px"><span style="flex:1">نستخدم الكوكيز لتحليل الزيارات وعرض الإعلانات، وحساباتك تتم على جهازك فقط. <a href="privacy.html" style="color:#065f46;font-weight:700">اعرف أكثر</a></span><button id="ckb" type="button" style="flex:0 0 auto;background:#065f46;color:#fff;border:0;border-radius:999px;padding:6px 16px;font:inherit;font-weight:700;cursor:pointer">موافق</button></div></div>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})};</script>
+<script>
+(function(){var n=document.querySelector('nav');if(!n||n.classList.contains('grid'))return;
+function norm(s){s=(s||'').replace(/[?#].*$/,'').replace(/\.html$/,'');return s===''?'index':s}
+var f=norm(location.pathname.split('/').pop());var as=n.querySelectorAll('a'),act=null;
+for(var i=0;i<as.length;i++){var on=norm(as[i].getAttribute('href'))===f;as[i].classList.toggle('active',on);if(on)act=as[i]}
+if(act&&act.scrollIntoView){try{act.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}}
+var d=false,sx=0,ss=0,mv=false;
+n.addEventListener('mousedown',function(e){d=true;mv=false;sx=e.clientX;ss=n.scrollLeft});
+window.addEventListener('mousemove',function(e){if(!d)return;if(Math.abs(e.clientX-sx)>6)mv=true;n.scrollLeft=ss-(e.clientX-sx)});
+window.addEventListener('mouseup',function(){d=false});
+n.addEventListener('click',function(e){if(mv){e.preventDefault();mv=false}},true);})();
+(function(){var b=document.getElementById('ck');if(!b)return;
+function seen(){try{if(localStorage.getItem('zakat_ck')==='1'||localStorage.getItem('ck')==='1')return true}catch(e){}
+try{if(sessionStorage.getItem('zakat_ck')==='1')return true}catch(e){}
+try{return /(?:^|;\s*)zakat_ck=1/.test(document.cookie)}catch(e){return false}}
+function hide(){b.style.display='none';document.body.style.paddingBottom=''}
+if(!seen()){b.style.display='block';document.body.style.paddingBottom=b.offsetHeight+'px'}
+document.getElementById('ckb').onclick=function(){
+try{localStorage.setItem('zakat_ck','1');localStorage.setItem('ck','1')}catch(e){}
+try{sessionStorage.setItem('zakat_ck','1')}catch(e){}
+try{document.cookie='zakat_ck=1;max-age=31536000;path=/;SameSite=Lax'}catch(e){}
+hide()};})();
+</script>
 </body></html>

@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>حاسبة الزكاة | احسب زكاتك في دقيقة - المال والذهب والزروع والمواشي والعقارات والفطر والأسهم والتجارة</title>
-<meta name="description" content="احسب زكاة المال والذهب والزروع والمواشي والعقارات والفطر والأسهم وعروض التجارة مجاناً بالعربي، بكل العملات العربية. تعرف على النصاب والنسبة وطريقة الحساب.">
-<meta name="robots" content="index,follow">
+<title>حاسبة الزكاة | احسبها صح - كل أنواع الزكاة بكل العملات العربية</title>
+<meta name="description" content="احسب زكاة المال والذهب والزروع والأنعام والعقارات والأسهم وعروض التجارة وزكاة الفطر مجاناً بالعربي، مع شرح النصاب والنسبة وأمثلة محسوبة.">
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://magdymo.github.io/zacaty-/"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="حاسبة الزكاة - احسبها صح"><meta property="og:title" content="حاسبة الزكاة | احسبها صح - كل أنواع الزكاة بكل العملات العربية"><meta property="og:description" content="احسب زكاة المال والذهب والزروع والأنعام والعقارات والأسهم وعروض التجارة وزكاة الفطر مجاناً بالعربي، مع شرح النصاب والنسبة وأمثلة محسوبة."><meta property="og:url" content="https://magdymo.github.io/zacaty-/"><meta property="og:image" content="https://magdymo.github.io/zacaty-/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><meta name="theme-color" content="#064e3b">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -31,13 +31,20 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px
 .steps{display:grid;gap:10px}.step{background:#ecfdf5;border-radius:16px;padding:12px;text-align:center}
 .pills{display:flex;flex-wrap:wrap;gap:10px}.pills a{border:2px solid #065f46;background:#f0fdf4;border-radius:999px;padding:8px 18px}
 footer{text-align:center;color:#d1fae5;font-size:14px;padding:10px 16px 32px}footer a{color:#facc15;display:inline-block;margin:0 8px}
+
+header{padding:12px 14px 4px}header img{width:64px;height:64px;border-radius:16px}
+header h1{font-size:28px;margin:2px 0 0;line-height:1.4}header p{font-size:14px;line-height:1.6}
+.wrap{padding-top:6px}
+.curbar{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;border-radius:999px;padding:5px 14px;margin:0 0 10px;font-size:15px;font-weight:700;color:#064e3b}
+.cbtn{position:relative;overflow:hidden;background:#ecfdf5;border:1.5px solid #065f46;color:#065f46;border-radius:999px;padding:1px 14px;font-size:14px;font-weight:800;cursor:pointer}
+.cbtn select{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;padding:0;border:0;cursor:pointer;font-size:16px}
+.grid{gap:10px}.tile{min-height:96px;border-radius:20px;gap:2px;padding:10px;font-size:18px}.tile span{font-size:34px}
+.wide{min-height:60px}.wide span{font-size:26px}
 </style></head><body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3XSZ8RL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header><img src="icon-192.png" alt="أيقونة حاسبة الزكاة"><h1>حاسبة الزكاة</h1><p>احسبها صح، بكل العملات العربية وبدون تسجيل</p></header>
 <div class="wrap">
-<div id="currency-bar" class="currency-bar">
-  <label style="font-weight:800;font-size:16px">💱 اختر عملتك من هنا - وهتتطبق على كل الحاسبات: </label>
-  <select id="currencySelect" onchange="changeCurrency(this.value)">
+<div id="currency-bar" class="curbar"><span>العملة: <b class="cur-name">جنيه مصري</b></span><span class="cbtn">تغيير<select id="currencySelect" aria-label="تغيير العملة" onchange="changeCurrency(this.value)">
     <option value="EGP">🇪🇬 مصر - جنيه مصري</option>
     <option value="SAR">🇸🇦 السعودية - ريال سعودي</option>
     <option value="AED">🇦🇪 الإمارات - درهم إماراتي</option>
@@ -58,141 +65,74 @@ footer{text-align:center;color:#d1fae5;font-size:14px;padding:10px 16px 32px}foo
     <option value="ILS">🇵🇸 فلسطين - شيكل</option>
     <option value="MRU">🇲🇷 موريتانيا - أوقية</option>
     <option value="SOS">🇸🇴 الصومال - شلن صومالي</option>
-  </select>
-  <div id="curHint" style="font-size:13px;color:#065f46;margin-top:6px">كل الحسابات الآن بالجنيه المصري - اختر عملتك مرة واحدة، وكل الحاسبات هتشتغل بيها.</div>
-  <!-- نسخة-شريط-العملة-الثابت-v3 --><div id="curSaved" style="display:none;background:#fef3c7;padding:6px 10px;border-radius:999px;font-size:13px;margin-top:6px">✅ تم حفظ عملتك - كل الحاسبات الآن بنفس العملة.</div>
-</div>
+  </select></span></div>
 
 <nav class="grid" id="calculators" aria-label="الحاسبات">
 <a class="tile" href="zakat-mal.html"><span>💰</span>المال والذهب</a>
+<a class="tile" href="zakat-tijara.html"><span>🛒</span>عروض التجارة</a>
 <a class="tile" href="zakat-zuroo.html"><span>🌾</span>الزروع والثمار</a>
 <a class="tile" href="zakat-anam.html"><span>🐪</span>الأنعام</a>
 <a class="tile" href="zakat-aqarat.html"><span>🏠</span>العقارات</a>
-<a class="tile" href="zakat-fitr.html"><span>🌙</span>زكاة الفطر</a>
 <a class="tile" href="zakat-ashum.html"><span>📈</span>الأسهم</a>
-<a class="tile" href="zakat-tijara.html"><span>🛒</span>عروض التجارة</a>
+<a class="tile" href="zakat-fitr.html"><span>🌙</span>زكاة الفطر</a>
 <a class="tile" href="masaref-zakat.html"><span>🤲</span>مصارف الزكاة</a>
-<a class="tile wide" href="#what"><span>📚</span>اعرف أكتر عن الزكاة</a>
+<a class="tile wide" href="#what"><span>📚</span>اعرف أكثر عن الزكاة</a>
 </nav>
 <div class="card" id="what"><h2>ما هي الزكاة؟</h2>
 <p><b>الزكاة</b> هي الركن الثالث من أركان الإسلام، وهي حق الفقراء في مال الأغنياء. تجب على المسلم إذا بلغ ماله النصاب، ومر عليه حول هجري كامل، وكان فائضاً عن حاجته الأصلية.</p>
 <p>ليست الزكاة مجرد رقم تخرجه، بل هي تطهير للمال، وبركة فيه، وشكر لله على نعمه. قال تعالى: <b>﴿خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا﴾</b>.</p>
-<p>في هذا الموقع، ستجد 7 حاسبات لكل أنواع الزكاة: المال والذهب، الزروع والثمار، الأنعام، العقارات، زكاة الفطر، الأسهم، وعروض التجارة. كل حاسبة تشرح لك النصاب والنسبة وطريقة الحساب، وتخرج لك النتيجة بالعملة التي تختارها من الأعلى.</p>
+<p>في هذا الموقع، ستجد 7 حاسبات لكل أنواع الزكاة: المال والذهب، عروض التجارة، الزروع والثمار، الأنعام، العقارات، الأسهم، وزكاة الفطر. كل حاسبة تشرح لك النصاب والنسبة وطريقة الحساب، وتخرج لك النتيجة بالعملة التي تختارها من الأعلى.</p>
 </div>
 
 <div class="card"><h2>دليل الحاسبات</h2>
 <p><b><a href="zakat-mal.html">💰 زكاة المال والذهب والفضة</a></b><br>اجمع الكاش والذهب والفضة واطرح الديون. لو بلغت النصاب ومر حول هجري، زكاتك = المبلغ ÷ 40. النصاب: 85 جرام ذهب عيار 24 (ما يعادل نحو 97 جرام عيار 21). النسبة: 2.5%.</p>
+<p><b><a href="zakat-tijara.html">🛒 زكاة عروض التجارة</a></b><br>بضاعة + كاش + ديون لك - ديون عليك. تُقوَّم البضاعة بسعر البيع يوم الحول. النصاب: 85 جرام ذهب. النسبة: 2.5%.</p>
 <p><b><a href="zakat-zuroo.html">🌾 زكاة الزروع والثمار</a></b><br>تخرج يوم الحصاد، من غير حول. لو سقيت بمطر السماء 10%، ولو سقيت بتكلفة 5%. النصاب: 653 كجم قمح. النسبة: 5% أو 10%.</p>
 <p><b><a href="zakat-anam.html">🐪 زكاة الأنعام</a></b><br>للإبل والبقر والغنم السائمة. ادخل العدد والنوع، وسيظهر لك كم شاة أو كم بقرة تخرج. النصاب: 5 إبل / 30 بقر / 40 غنم. تخرج من نفس النوع.</p>
 <p><b><a href="zakat-aqarat.html">🏠 زكاة العقارات</a></b><br>شقة السكن لا زكاة فيها. شقة الإيجار: الزكاة على الإيجار المدخر. شقة التجارة: الزكاة على قيمتها كل سنة. النصاب: 85 جرام ذهب. النسبة: 2.5%.</p>
-<p><b><a href="zakat-fitr.html">🌙 زكاة الفطر</a></b><br>تخرج قبل صلاة العيد عن كل فرد. مقدارها صاع (حوالي 3 كيلو) من غالب قوت البلد، أو قيمتها مالاً. المقدار: 3 كيلو للفرد. الوقت: قبل العيد.</p>
 <p><b><a href="zakat-ashum.html">📈 زكاة الأسهم</a></b><br>لو الأسهم للتجارة: تزكي قيمتها السوقية. لو للاستثمار: تزكي الأرباح المدخرة والكاش فقط. النصاب: 85 جرام ذهب. النسبة: 2.5%.</p>
-<p><b><a href="zakat-tijara.html">🛒 زكاة عروض التجارة</a></b><br>بضاعة + كاش + ديون لك - ديون عليك. تُقوَّم البضاعة بسعر البيع يوم الحول. النصاب: 85 جرام ذهب. النسبة: 2.5%.</p>
+<p><b><a href="zakat-fitr.html">🌙 زكاة الفطر</a></b><br>تخرج قبل صلاة العيد عن كل فرد. مقدارها صاع (حوالي 3 كيلو) من غالب قوت البلد، أو قيمتها مالاً. المقدار: 3 كيلو للفرد. الوقت: قبل العيد.</p>
 <p><b><a href="masaref-zakat.html">🤲 مصارف الزكاة - لمن تعطيها؟</a></b><br>الفقراء والمساكين والعاملون عليها والمؤلفة قلوبهم وفي الرقاب والغارمون وفي سبيل الله وابن السبيل.</p>
 </div>
 <div class="card"><h2>كيف تحسب زكاتك في 3 خطوات؟</h2><div class="steps">
-<div class="step"><b>1</b><br><b>اختر عملتك</b><br>من الشريط اللي فوق في الرئيسية، مرة واحدة.</div>
+<div class="step"><b>1</b><br><b>اختر عملتك</b><br>اضغط «تغيير» جنب العملة فوق، مرة واحدة.</div>
 <div class="step"><b>2</b><br><b>ادخل على الحاسبة</b><br>اضغط على الكارت اللي يناسبك.</div>
 <div class="step"><b>3</b><br><b>اكتب أرقامك</b><br>اكتب أرقامك بعملتك واضغط احسب، هتطلع النتيجة بالمعادلة.</div>
 </div></div>
 
-<div class="card"><h2>💰 أسعار الذهب الاسترشادية (عيار 21) - تتغير مع عملتك</h2>
-<table><tr><th>الدولة</th><th>العملة</th><th>سعر الجرام تقريباً</th></tr>
-<tr><td>🇪🇬 مصر</td><td>جنيه مصري</td><td class="gold-price" data-cur="EGP">5,600 جنيه</td></tr>
-<tr><td>🇸🇦 السعودية</td><td>ريال سعودي</td><td class="gold-price" data-cur="SAR">350 ريال</td></tr>
-<tr><td>🇦🇪 الإمارات</td><td>درهم إماراتي</td><td class="gold-price" data-cur="AED">340 درهم</td></tr>
-<tr><td>🇶🇦 قطر</td><td>ريال قطري</td><td class="gold-price" data-cur="QAR">350 ريال</td></tr>
-<tr><td>🇰🇼 الكويت</td><td>دينار كويتي</td><td class="gold-price" data-cur="KWD">28 دينار</td></tr>
-<tr><td>🇧🇭 البحرين</td><td>دينار بحريني</td><td class="gold-price" data-cur="BHD">35 دينار</td></tr>
-<tr><td>🇴🇲 عمان</td><td>ريال عماني</td><td class="gold-price" data-cur="OMR">36 ريال</td></tr></table>
-<p style="font-size:13px;color:#92400e">⚠️ آخر مراجعة لهذه الأسعار: ديسمبر 2026. هي تقريبية وتتغير كل يوم. اكتب سعر اليوم في بلدك من محل الذهب أو من جوجل: اكتب "سعر الذهب اليوم في السعودية" مثلاً.</p></div>
+<div class="card"><h2>💰 كيف أعرف سعر الذهب اليوم؟</h2><p>النصاب يعتمد على سعر الذهب في يوم حسابك، وهو يتغير كل يوم. فاكتب في جوجل «سعر الذهب اليوم في بلدك» وخذ سعر جرام عيار 24، أو اسأل محل الذهب. وإن كان معك سعر عيار 21 فقط فاضربه في 24 واقسمه على 21 لتحصل على سعر عيار 24. ثم اكتب السعر في الحاسبة وهي تحسب لك النصاب (85 جراماً عيار 24).</p></div>
 
-<div class="card"><h2>مقالات إرشادية</h2><div class="pills"><a href="guide-nisab-hawl.html">النصاب والحول: متى تجب الزكاة؟</a><a href="masaref-zakat.html">مصارف الزكاة</a></div></div>
+<div class="card"><h2>مقالات إرشادية</h2><div class="pills"><a href="guide-nisab-hawl.html">النصاب والحول: متى تجب عليك الزكاة؟</a><a href="zakat-salary.html">زكاة الراتب والمدخرات: كيف تحسبها؟</a><a href="zakat-gold-jewelry.html">زكاة الذهب: الحلي المستعمل والسبائك</a><a href="zakat-savings-dollar.html">زكاة المدخرات: البنك والدولار وسبائك الذهب</a><a href="masaref-zakat.html">مصارف الزكاة الثمانية: لمن تُعطى زكاتك؟</a><a href="articles.html">كل المقالات ←</a></div></div>
 
 <div class="card"><h2>أسئلة شائعة</h2>
-<p><b>هل لازم أغير العملة في كل حاسبة؟</b><br>لا. غيرها مرة واحدة من الرئيسية هنا، وكل الحاسبات هتشتغل بنفس العملة لوحدها.</p>
+<p><b>هل لازم أغير العملة في كل حاسبة؟</b><br>لا. غيّرها مرة واحدة، من الرئيسية أو من أي حاسبة، وكل الحاسبات هتشتغل بنفس العملة لوحدها.</p>
 <p><b>هل الحاسبة تفتي؟</b><br>لا، الحاسبة تعليمية استرشادية. عند الشك، راجع دار الإفتاء أو أهل العلم في بلدك.</p>
 <p><b>هل بياناتي بتتسجل؟</b><br>لا، كل الحسابات بتتم في جهازك فقط، ولا نرسل أي بيانات.</p>
 </div>
 </div>
-<footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a> | <a href="guide-nisab-hawl.html">مقالات</a></footer>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})};</script>
-
-
+<footer>© 2026 حاسبة الزكاة - احسبها صح | حاسبة تعليمية استرشادية، وعند الشك راجع دار الإفتاء أو أهل العلم.<br><a href="privacy.html">سياسة الخصوصية</a> | <a href="about.html">من نحن</a> | <a href="contact.html">اتصل بنا</a> | <a href="articles.html">مقالات</a></footer>
+<div id="ck" role="dialog" aria-label="الكوكيز" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#0f2e24;border-top:2px solid #065f46;padding:7px 12px calc(7px + env(safe-area-inset-bottom));font-size:13px;line-height:1.5;box-shadow:0 -4px 14px rgba(0,0,0,.25)"><div style="max-width:760px;margin:auto;display:flex;align-items:center;gap:10px"><span style="flex:1">نستخدم الكوكيز لتحليل الزيارات وعرض الإعلانات، وحساباتك تتم على جهازك فقط. <a href="privacy.html" style="color:#065f46;font-weight:700">اعرف أكثر</a></span><button id="ckb" type="button" style="flex:0 0 auto;background:#065f46;color:#fff;border:0;border-radius:999px;padding:6px 16px;font:inherit;font-weight:700;cursor:pointer">موافق</button></div></div>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})};</script>
 <script>
-// ===== العملة الرئيسية - دايماً ظاهرة ومحفوظة =====
-const CURRENCIES = {
-  EGP:{name:'جنيه مصري', short:'جنيه', gold21:5600, rice:35},
-  SAR:{name:'ريال سعودي', short:'ريال', gold21:350, rice:15},
-  AED:{name:'درهم إماراتي', short:'درهم', gold21:340, rice:14},
-  QAR:{name:'ريال قطري', short:'ريال', gold21:350, rice:16},
-  KWD:{name:'دينار كويتي', short:'دينار', gold21:28, rice:1.2},
-  BHD:{name:'دينار بحريني', short:'دينار', gold21:35, rice:1.5},
-  OMR:{name:'ريال عماني', short:'ريال', gold21:36, rice:1.6},
-  JOD:{name:'دينار أردني', short:'دينار', gold21:66, rice:1.2},
-  MAD:{name:'درهم مغربي', short:'درهم', gold21:850, rice:18},
-  DZD:{name:'دينار جزائري', short:'دينار', gold21:21000, rice:250},
-  TND:{name:'دينار تونسي', short:'دينار', gold21:290, rice:5},
-  LYD:{name:'دينار ليبي', short:'دينار', gold21:450, rice:8},
-  LBP:{name:'ليرة لبنانية', short:'ليرة', gold21:8500000, rice:150000},
-  IQD:{name:'دينار عراقي', short:'دينار', gold21:125000, rice:2500},
-  YER:{name:'ريال يمني', short:'ريال', gold21:23000, rice:1500},
-  SYP:{name:'ليرة سورية', short:'ليرة', gold21:1200000, rice:15000},
-  SDG:{name:'جنيه سوداني', short:'جنيه', gold21:56000, rice:2500},
-  ILS:{name:'شيكل', short:'شيكل', gold21:340, rice:12},
-  MRU:{name:'أوقية موريتانية', short:'أوقية', gold21:3700, rice:120},
-  SOS:{name:'شلن صومالي', short:'شلن', gold21:54000, rice:2500}
-};
-function getCurCode(){ return localStorage.getItem('zakat_currency') || 'EGP'; }
-function getCur(){ return CURRENCIES[getCurCode()] || CURRENCIES.EGP; }
-function applyCurrencyHome(){
-  let cur = getCur();
-  let sel = document.getElementById('currencySelect');
-  if(sel) sel.value = getCurCode();
-  let hint = document.getElementById('curHint');
-  if(hint) hint.textContent = 'كل الحسابات الآن ب' + cur.name + ' - اختر عملتك مرة واحدة، وكل الحاسبات هتشتغل بيها.';
-  document.querySelectorAll('.gold-price').forEach(el=>{ el.style.background = el.dataset.cur===getCurCode() ? '#fef3c7' : 'transparent'; el.style.fontWeight = el.dataset.cur===getCurCode() ? '900' : '400'; });
-}
-function changeCurrency(code){
-  localStorage.setItem('zakat_currency', code);
-  applyCurrencyHome();
-  let note = document.getElementById('curSaved');
-  if(note){ note.style.display='block'; note.textContent = '✅ تم حفظ ' + getCur().name + ' - كل الحاسبات الآن بنفس العملة.'; setTimeout(()=>{ note.style.display='none'; }, 4000); }
-}
-document.addEventListener('DOMContentLoaded', applyCurrencyHome);
-function gotoCurrencyBar(){
-  let b=document.getElementById('currency-bar');
-  if(!b) return;
-  b.scrollIntoView({behavior:'smooth', block:'center'});
-  b.style.outline='3px solid #facc15'; b.style.background='#fefce8';
-  setTimeout(()=>{ b.style.outline=''; b.style.background='#fff'; }, 2500);
-}
-function maybeGotoCurrency(){
-  let want = false;
-  try{ if(sessionStorage.getItem('zakat_goto_currency')==='1'){ want=true; sessionStorage.removeItem('zakat_goto_currency'); } }catch(e){}
-  if(location.hash === '#currency-bar') want=true;
-  if(want) setTimeout(gotoCurrencyBar, 350);
-}
-window.addEventListener('load', maybeGotoCurrency);
-document.addEventListener('DOMContentLoaded', maybeGotoCurrency);
-window.addEventListener('pageshow', maybeGotoCurrency);
-</script>
+var CURRENCIES={EGP:{name:'جنيه مصري',rice:35},SAR:{name:'ريال سعودي',rice:15},AED:{name:'درهم إماراتي',rice:14},QAR:{name:'ريال قطري',rice:16},KWD:{name:'دينار كويتي',rice:1.2},BHD:{name:'دينار بحريني',rice:1.5},OMR:{name:'ريال عماني',rice:1.6},JOD:{name:'دينار أردني',rice:1.2},MAD:{name:'درهم مغربي',rice:18},DZD:{name:'دينار جزائري',rice:250},TND:{name:'دينار تونسي',rice:5},LYD:{name:'دينار ليبي',rice:8},LBP:{name:'ليرة لبنانية',rice:150000},IQD:{name:'دينار عراقي',rice:2500},YER:{name:'ريال يمني',rice:1500},SYP:{name:'ليرة سورية',rice:15000},SDG:{name:'جنيه سوداني',rice:2500},ILS:{name:'شيكل',rice:12},MRU:{name:'أوقية موريتانية',rice:120},SOS:{name:'شلن صومالي',rice:2500}};
+function getCurCode(){try{return localStorage.getItem('zakat_currency')||'EGP'}catch(e){return 'EGP'}}
+function getCur(){return CURRENCIES[getCurCode()]||CURRENCIES.EGP}
+function applyCurrencyHome(){var c=getCur(),code=getCurCode(),sel=document.getElementById('currencySelect');if(sel)sel.value=code;
+document.querySelectorAll('.cur-name').forEach(function(e){e.textContent=c.name});
+document.querySelectorAll('.gold-price').forEach(function(el){var on=el.dataset.cur===code;el.style.background=on?'#fef3c7':'transparent';el.style.fontWeight=on?'900':'400'})}
+function changeCurrency(code){try{localStorage.setItem('zakat_currency',code)}catch(e){}applyCurrencyHome()}
+applyCurrencyHome();window.addEventListener('pageshow',applyCurrencyHome);
 
-<script>
-// سحب الشريط بالماوس على الكمبيوتر - على الموبايل يشتغل باللمس لوحده
-(function(){
-  let nav = document.querySelector('nav');
-  if(!nav) return;
-  let down=false, startX=0, startScroll=0;
-  nav.addEventListener('mousedown', e=>{ down=true; startX=e.clientX; startScroll=nav.scrollLeft; });
-  window.addEventListener('mousemove', e=>{ if(!down) return; nav.scrollLeft = startScroll - (e.clientX - startX); });
-  window.addEventListener('mouseup', ()=>{ down=false; });
-  nav.addEventListener('click', e=>{
-    // لو كان بيسحب، امنع فتح الرابط بالغلط
-    if(Math.abs(nav.scrollLeft - startScroll) > 6){ e.preventDefault(); e.stopPropagation(); }
-  }, true);
-})();
+(function(){var b=document.getElementById('ck');if(!b)return;
+function seen(){try{if(localStorage.getItem('zakat_ck')==='1'||localStorage.getItem('ck')==='1')return true}catch(e){}
+try{if(sessionStorage.getItem('zakat_ck')==='1')return true}catch(e){}
+try{return /(?:^|;\s*)zakat_ck=1/.test(document.cookie)}catch(e){return false}}
+function hide(){b.style.display='none';document.body.style.paddingBottom=''}
+if(!seen()){b.style.display='block';document.body.style.paddingBottom=b.offsetHeight+'px'}
+document.getElementById('ckb').onclick=function(){
+try{localStorage.setItem('zakat_ck','1');localStorage.setItem('ck','1')}catch(e){}
+try{sessionStorage.setItem('zakat_ck','1')}catch(e){}
+try{document.cookie='zakat_ck=1;max-age=31536000;path=/;SameSite=Lax'}catch(e){}
+hide()};})();
 </script>
-<div id="ck" style="display:none;position:fixed;inset:auto 10px 10px 10px;z-index:99;background:#fff;color:#0f2e24;border:2px solid #065f46;border-radius:18px;padding:12px;font-size:15px;line-height:1.7;box-shadow:0 8px 24px rgba(0,0,0,.35);max-width:560px;margin:auto">نستخدم ملفات تعريف الارتباط (Cookies) لتحليل الزيارات وعرض الإعلانات. الحسابات تتم على جهازك ولا تُرسل لنا. <a href="privacy.html" style="color:#065f46;font-weight:700">اعرف أكثر</a> <button onclick="try{localStorage.setItem('ck','1')}catch(e){};this.parentNode.style.display='none'" style="background:#065f46;color:#fff;border:0;border-radius:999px;padding:6px 18px;font:inherit;margin-inline-start:8px">موافق</button></div>
-<script>try{if(!localStorage.getItem('ck'))document.getElementById('ck').style.display='block'}catch(e){}</script>
 </body></html>
